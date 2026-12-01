@@ -1,0 +1,2256 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQUITOS ARTE | Ruta Artesanal Amazónica - Guía Oficial del Viajero</title>
+    <meta name="description" content="Guía cultural y turística de artesanías en Iquitos, Loreto - Perú. Explora mercados, bulevares y comunidades nativas ordenados del más barato al más caro con precios reales y fotos auténticas.">
+
+    <!-- Favicon temático -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Playfair Display / Cormorant para títulos artesanales elegantes y Plus Jakarta Sans para lectura -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons 6.5.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Configuración personalizada inspirada en los tejidos y artesanías amazónicas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        cormorant: ['"Cormorant Garamond"', 'serif'],
+                    },
+                    colors: {
+                        // Fondo oscuro inspirado en telares tradicionales y maderas densas
+                        woodDark: {
+                            950: '#0c0704',
+                            900: '#140c08',
+                            850: '#1b110b',
+                            800: '#261810',
+                            700: '#382319',
+                        },
+                        // Verde profundo de selva y chambira
+                        selva: {
+                            950: '#04140c',
+                            900: '#082417',
+                            800: '#0f3c27',
+                            700: '#17593c',
+                            600: '#227b54',
+                            500: '#2fa371',
+                            400: '#4ade80',
+                            300: '#86efac',
+                        },
+                        // Rojo Palo Sangre / Achiote / Huayruro
+                        paloSangre: {
+                            900: '#450a0a',
+                            800: '#7f1d1d',
+                            700: '#991b1b',
+                            600: '#b91c1c',
+                            500: '#dc2626',
+                            400: '#f87171',
+                        },
+                        // Colores joya de los bordados tradicionales Kené
+                        kene: {
+                            magenta: '#e11d48',
+                            rose: '#f43f5e',
+                            cyan: '#06b6d4',
+                            turquoise: '#14b8a6',
+                            yellow: '#facc15',
+                            amber: '#f59e0b',
+                            orange: '#ea580c',
+                            gold: '#fbbf24',
+                        },
+                        // Tonos naturales de corteza Llanchama y algodón nativo
+                        llanchama: {
+                            50: '#faf6f0',
+                            100: '#f5efe6',
+                            200: '#e7dccc',
+                            300: '#d5c4af',
+                            700: '#6b5442',
+                            800: '#423327',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Fondo con textura artística inspirada en patrones geométricos Shipibo-Konibo (Kené) */
+        body {
+            background-color: #0c0704;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(225, 29, 72, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 88% 60%, rgba(245, 158, 11, 0.18) 0%, transparent 48%),
+                radial-gradient(circle at 50% 90%, rgba(34, 123, 84, 0.22) 0%, transparent 55%),
+                url("data:image/svg+xml,%3Csvg width='90' height='90' viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23f59e0b' stroke-width='0.6' stroke-opacity='0.1'%3E%3Cpath d='M45 0 L90 45 L45 90 L0 45 Z M45 18 L72 45 L45 72 L18 45 Z'/%3E%3Ccircle cx='45' cy='45' r='8' stroke='%23e11d48' stroke-width='0.5' stroke-opacity='0.12'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            color: #f5efe6;
+        }
+
+        /* Borde decorativo inspirado en el bordado circular Kené */
+        .kene-border {
+            border: 1px solid rgba(251, 191, 36, 0.3);
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.1);
+        }
+
+        /* Tarjetas de lugares con profundidad artesanal */
+        .place-card {
+            background: linear-gradient(155deg, rgba(27, 17, 11, 0.94) 0%, rgba(15, 60, 39, 0.88) 50%, rgba(12, 7, 4, 0.96) 100%);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 158, 11, 0.22);
+            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .place-card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(250, 204, 21, 0.65);
+            box-shadow: 0 25px 45px -10px rgba(0, 0, 0, 0.85), 0 0 30px rgba(225, 29, 72, 0.22);
+        }
+
+        /* Tarjetas de galería */
+        .gallery-card {
+            background: linear-gradient(165deg, rgba(20, 12, 8, 0.95) 0%, rgba(69, 10, 10, 0.85) 60%, rgba(12, 7, 4, 0.98) 100%);
+            border: 1px solid rgba(225, 29, 72, 0.25);
+            transition: all 0.35s ease;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(244, 63, 94, 0.7);
+            box-shadow: 0 22px 38px -8px rgba(0, 0, 0, 0.8), 0 0 25px rgba(250, 204, 21, 0.2);
+        }
+
+        .zoom-img {
+            transition: transform 0.65s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .place-card:hover .zoom-img,
+        .gallery-card:hover .zoom-img {
+            transform: scale(1.08);
+        }
+
+        /* Resplandor especial para piezas emblemáticas */
+        .artisan-glow {
+            text-shadow: 0 0 20px rgba(245, 158, 11, 0.45);
+        }
+
+        /* Scrollbar estilizada */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0c0704;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #7f1d1d;
+            border-radius: 5px;
+            border: 2px solid #0c0704;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f59e0b;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-kene-magenta selection:text-white">
+
+    <!-- ======================================================================
+         BARRA DE NAVEGACIÓN SUPERIOR
+         ====================================================================== -->
+    <header class="sticky top-0 z-50 bg-woodDark-950/92 backdrop-blur-md border-b border-kene-amber/25 shadow-2xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo & Identidad de la Marca -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="relative w-12 h-12 rounded-2xl bg-gradient-to-tr from-kene-magenta via-kene-amber to-selva-500 p-0.5 shadow-xl group-hover:rotate-6 transition-transform">
+                        <div class="w-full h-full bg-woodDark-900 rounded-[14px] flex items-center justify-center text-kene-yellow text-2xl font-bold">
+                            <i class="fa-solid fa-feather-pointed"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-serif font-black text-xl sm:text-2xl tracking-wider text-white">IQUITOS ARTE</span>
+                            <span class="px-2 py-0.5 text-[9px] font-black rounded-full bg-kene-magenta/30 text-kene-rose border border-kene-magenta/40 uppercase tracking-widest hidden sm:inline-block">Loreto • Perú</span>
+                        </div>
+                        <p class="text-xs text-kene-amber font-semibold tracking-wide flex items-center gap-1.5" data-i18n="tagline">
+                            <span>Ruta Artesanal Amazónica</span>
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Enlaces de navegación rápida -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-llanchama-200">
+                    <a href="#lugares-precios" class="hover:text-kene-yellow transition flex items-center gap-2" data-i18n="navPlaces">
+                        <i class="fa-solid fa-store text-kene-amber text-xs"></i>
+                        <span>Lugares y Precios</span>
+                    </a>
+                    <a href="#galeria-artesanias" class="hover:text-kene-rose transition flex items-center gap-2" data-i18n="navGallery">
+                        <i class="fa-solid fa-palette text-kene-magenta text-xs"></i>
+                        <span>Galería de Artesanías</span>
+                    </a>
+                    <a href="#consejos-viajero" class="hover:text-selva-400 transition flex items-center gap-2" data-i18n="navTips">
+                        <i class="fa-solid fa-compass text-selva-400 text-xs"></i>
+                        <span>Consejos al Viajero</span>
+                    </a>
+                </nav>
+
+                <!-- Selector de Idiomas y Botón Administrador -->
+                <div class="flex items-center gap-2.5">
+                    <div class="flex items-center gap-1 bg-woodDark-900/95 p-1.5 rounded-2xl border border-kene-amber/35 shadow-inner">
+                        <button onclick="setLanguage('es')" id="btn-es" class="lang-btn px-2.5 py-1 rounded-xl text-xs font-bold transition flex items-center gap-1 bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950 shadow">
+                            <span>🇪🇸</span> <span class="hidden sm:inline">ES</span>
+                        </button>
+                        <button onclick="setLanguage('en')" id="btn-en" class="lang-btn px-2.5 py-1 rounded-xl text-xs font-bold transition flex items-center gap-1 text-llanchama-200 hover:text-white">
+                            <span>🇺🇸</span> <span class="hidden sm:inline">EN</span>
+                        </button>
+                        <button onclick="setLanguage('pt')" id="btn-pt" class="lang-btn px-2.5 py-1 rounded-xl text-xs font-bold transition flex items-center gap-1 text-llanchama-200 hover:text-white">
+                            <span>🇧🇷</span> <span class="hidden sm:inline">PT</span>
+                        </button>
+                    </div>
+
+                    <button onclick="openAdminModal()" id="adminHeaderBtn" class="px-3.5 py-2 rounded-2xl bg-woodDark-900/95 hover:bg-kene-magenta/90 text-kene-yellow hover:text-white border border-kene-amber/40 text-xs font-black transition flex items-center gap-1.5 shadow-lg" title="Panel de Administrador">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span class="hidden sm:inline" id="adminHeaderLabel">Admin</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================================================
+         HERO SECTION: PORTADA CULTURAL VIBRANTE
+         ====================================================================== -->
+    <section class="relative pt-12 pb-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Columna Izquierda: Información Principal -->
+                <div class="lg:col-span-7 space-y-6 text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-woodDark-850 border border-kene-amber/40 text-kene-yellow text-xs sm:text-sm font-bold tracking-wide shadow-lg">
+                        <i class="fa-solid fa-seedling text-selva-400"></i>
+                        <span data-i18n="heroBadge">Guía Oficial del Viajero • Loreto, Perú</span>
+                    </div>
+
+                    <h1 class="font-serif font-black text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-tight sm:leading-none">
+                        <span data-i18n="heroTitle">Descubre el Color y el Alma de la Selva en Cada Artesanía de Iquitos</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-llanchama-200/90 leading-relaxed font-normal max-w-2xl" data-i18n="heroDesc">
+                        Explora los mercados tradicionales, bulevares y comunidades nativas (Bora, Shipibo-Konibo, Kukama y Yagua). Conoce dónde comprar piezas auténticas ordenadas del más barato al más caro y consulta abajo los productos y precios.
+                    </p>
+
+                    <!-- Botones de Acción -->
+                    <div class="flex flex-wrap items-center gap-4 pt-3">
+                        <a href="#lugares-precios" class="px-7 py-3.5 rounded-2xl bg-gradient-to-r from-paloSangre-600 via-kene-amber to-kene-yellow text-woodDark-950 font-black text-sm shadow-xl shadow-kene-amber/25 hover:scale-105 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-tags text-base"></i>
+                            <span data-i18n="btnHeroPlaces">Ver Lugares y Precios</span>
+                        </a>
+                        <a href="#galeria-artesanias" class="px-7 py-3.5 rounded-2xl bg-woodDark-900/90 hover:bg-woodDark-800 text-kene-yellow border border-kene-amber/40 font-bold text-sm shadow-lg hover:scale-105 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-images text-base text-kene-rose"></i>
+                            <span data-i18n="btnHeroGallery">Ver Galería de Artesanías</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Fotográfica de los Tejidos Amazónicos (Imagen Real Subida por el Usuario) -->
+                <div class="lg:col-span-5">
+                    <div class="relative group">
+                        <!-- Efecto de resplandor multicolor Kené -->
+                        <div class="absolute -inset-1.5 bg-gradient-to-tr from-kene-magenta via-kene-amber to-kene-cyan rounded-3xl blur-xl opacity-60 group-hover:opacity-90 transition duration-700"></div>
+                        
+                        <div class="relative rounded-3xl overflow-hidden bg-woodDark-950 border border-kene-yellow/40 shadow-2xl">
+                            <div class="relative h-80 sm:h-96 w-full overflow-hidden">
+                                <img 
+                                    src="images/tejidos-alma-amazonica.png" 
+                                    alt="Tejidos con alma amazónica - Maestra artesana Shipibo-Konibo tejiendo en telar" 
+                                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                                    onerror="this.onerror=null; this.src='images/artesana-shipibo-telar.png';"
+                                >
+                                <div class="absolute inset-0 bg-gradient-to-t from-woodDark-950 via-woodDark-950/20 to-transparent"></div>
+
+                                <!-- Insignia flotante con el lema de los tejidos -->
+                                <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+                                    <span class="px-3.5 py-1.5 rounded-full text-xs font-black bg-woodDark-950/90 text-kene-yellow border border-kene-yellow/50 backdrop-blur-sm shadow-md" data-i18n="showcaseBadge">
+                                        ✨ Pieza Emblemática
+                                    </span>
+                                    <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-kene-magenta/80 text-white backdrop-blur-sm shadow">
+                                        Shipibo-Konibo
+                                    </span>
+                                </div>
+
+                                <div class="absolute bottom-4 left-4 right-4 space-y-1">
+                                    <h3 class="font-serif font-black text-2xl text-white artisan-glow leading-tight" data-i18n="showcaseTitle">
+                                        Tejidos con Alma Amazónica
+                                    </h3>
+                                    <p class="text-xs text-llanchama-200/90 font-medium italic" data-i18n="showcaseDesc">
+                                        "Textiles woven with the soul of the Amazon" • Bordados circulares en hilos brillantes, semillas de huayruro y maderas sagradas.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Fila de destacados de las Culturas Vivas -->
+            <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="p-5 rounded-2xl bg-woodDark-900/85 border border-kene-magenta/35 flex items-center gap-4 shadow-xl relative overflow-hidden">
+                    <div class="w-16 h-16 rounded-2xl overflow-hidden shrink-0 border-2 border-kene-amber/60 shadow-lg">
+                        <img src="images/artesana-shipibo-telar.png" alt="Maestra artesana Shipibo-Konibo tejiendo telar Kené" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div>
+                        <h2 class="font-serif font-bold text-base text-white" data-i18n="feat1Title">Culturas Vivas</h2>
+                        <p class="text-xs text-llanchama-200/85 mt-1 leading-relaxed" data-i18n="feat1">
+                            Telares pintados a mano con tintes naturales y diseños geométricos Kené.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-woodDark-900/80 border border-kene-amber/30 flex items-start gap-4 shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-kene-amber/20 text-kene-yellow flex items-center justify-center text-xl shrink-0 border border-kene-amber/40">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif font-bold text-base text-white" data-i18n="feat2Title">Amazonía Peruana</h2>
+                        <p class="text-xs text-llanchama-200/85 mt-1 leading-relaxed" data-i18n="feat2">
+                            Tejidos en fibra de chambira, cestería y máscaras ceremoniales en llanchama.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-woodDark-900/80 border border-selva-500/30 flex items-start gap-4 shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-selva-500/20 text-selva-400 flex items-center justify-center text-xl shrink-0 border border-selva-500/40">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif font-bold text-base text-white" data-i18n="feat3Title">Biojoyería y Maderas</h2>
+                        <p class="text-xs text-llanchama-200/85 mt-1 leading-relaxed" data-i18n="feat3">
+                            Collares de huayruro, tallas en palo sangre y cerbatanas tradicionales.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 1: DÓNDE COMPRAR ARTESANÍAS EN IQUITOS
+         (Ordenado de menor a mayor precio con fotos reales de cada lugar)
+         ====================================================================== -->
+    <section id="lugares-precios" class="py-16 border-t border-kene-amber/25 bg-woodDark-950/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Encabezado de la Sección -->
+            <div class="text-center max-w-3xl mx-auto mb-8 space-y-3">
+                <span class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-kene-magenta/20 text-kene-rose border border-kene-magenta/40 shadow-sm">
+                    <i class="fa-solid fa-arrow-down-short-wide"></i>
+                    <span data-i18n="placesBadge">Ordenado de Menor a Mayor Precio</span>
+                </span>
+                <h2 class="font-serif font-black text-3xl sm:text-4xl text-white tracking-tight" data-i18n="placesTitle">
+                    ¿Dónde Comprar Artesanías en Iquitos? (Más Barato a Más Caro)
+                </h2>
+                <p class="text-sm sm:text-base text-llanchama-200/85 leading-relaxed" data-i18n="placesSubtitle">
+                    Organizado desde las opciones más económicas hasta las piezas de galería. Selecciona un mercado para ver sus productos destacados en el panel lateral.
+                </p>
+            </div>
+
+            <!-- Barra de Pestaña MERCADOS + Chips de Categoría Artesanal -->
+            <div class="mb-8 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-kene-amber/25 pb-3">
+                    <div class="flex items-center gap-3">
+                        <span class="px-5 py-2 rounded-t-xl bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950 font-black text-xs sm:text-sm tracking-widest uppercase shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-store"></i>
+                            <span data-i18n="marketsTab">MERCADOS</span>
+                        </span>
+                        <a href="#galeria-artesanias" class="px-4 py-2 rounded-xl text-xs font-bold text-llanchama-200 hover:text-kene-yellow hover:bg-woodDark-900 transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-palette text-kene-rose"></i>
+                            <span data-i18n="navGallery">Galería de Artesanías</span>
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <button onclick="setBudgetFilter('all')" id="bud-all" class="filter-bud-btn px-3 py-1 rounded-full font-bold bg-kene-magenta text-white shadow transition">
+                            <span data-i18n="budAll">Todos</span>
+                        </button>
+                        <button onclick="setBudgetFilter('economico')" id="bud-economico" class="filter-bud-btn px-3 py-1 rounded-full font-bold bg-woodDark-800 text-llanchama-200 hover:text-white transition">
+                            <span data-i18n="budEco">Económico (≤ S/ 15)</span>
+                        </button>
+                        <button onclick="setBudgetFilter('medio')" id="bud-medio" class="filter-bud-btn px-3 py-1 rounded-full font-bold bg-woodDark-800 text-llanchama-200 hover:text-white transition">
+                            <span data-i18n="budMed">Medio (S/ 16 - S/ 40)</span>
+                        </button>
+                        <button onclick="setBudgetFilter('galeria')" id="bud-galeria" class="filter-bud-btn px-3 py-1 rounded-full font-bold bg-woodDark-800 text-llanchama-200 hover:text-white transition">
+                            <span data-i18n="budGal">Galería (S/ 45+)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Fila de Chips Redondeados por Tipo de Artesanía -->
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <button onclick="setCraftFilter('all')" id="chip-all" class="filter-chip-btn px-4 py-1.5 rounded-full text-xs font-black bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950 shadow-md transition">
+                        <span data-i18n="chipAll">Todos</span>
+                    </button>
+                    <button onclick="setCraftFilter('semillas')" id="chip-semillas" class="filter-chip-btn px-4 py-1.5 rounded-full text-xs font-bold bg-woodDark-900 border border-kene-amber/30 text-llanchama-200 hover:text-white hover:border-kene-yellow transition">
+                        <span data-i18n="chipSeeds">Semillas</span>
+                    </button>
+                    <button onclick="setCraftFilter('tagua')" id="chip-tagua" class="filter-chip-btn px-4 py-1.5 rounded-full text-xs font-bold bg-woodDark-900 border border-kene-amber/30 text-llanchama-200 hover:text-white hover:border-kene-yellow transition">
+                        <span data-i18n="chipTagua">Talla Tagua</span>
+                    </button>
+                    <button onclick="setCraftFilter('tejidos')" id="chip-tejidos" class="filter-chip-btn px-4 py-1.5 rounded-full text-xs font-bold bg-woodDark-900 border border-kene-amber/30 text-llanchama-200 hover:text-white hover:border-kene-yellow transition">
+                        <span data-i18n="chipWeavings">Tejidos</span>
+                    </button>
+                    <button onclick="setCraftFilter('cesteria')" id="chip-cesteria" class="filter-chip-btn px-4 py-1.5 rounded-full text-xs font-bold bg-woodDark-900 border border-kene-amber/30 text-llanchama-200 hover:text-white hover:border-kene-yellow transition">
+                        <span data-i18n="chipBasketry">Cestería</span>
+                    </button>
+                    <button onclick="setCraftFilter('pintura-escamas')" id="chip-pintura-escamas" class="filter-chip-btn px-4 py-1.5 rounded-full text-xs font-bold bg-woodDark-900 border border-kene-amber/30 text-llanchama-200 hover:text-white hover:border-kene-yellow transition">
+                        <span data-i18n="chipPaintScales">Pintura/Escamas</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Contenido Principal: Izquierda (Mercados en 3 columnas) + Derecha (Sidebar Productos) -->
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-7 items-start">
+                <!-- Izquierda: Tarjetas de Mercados -->
+                <div id="places-grid" class="xl:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <!-- Se inyecta dinámicamente con JavaScript -->
+                </div>
+
+                <!-- Derecha: Sidebar PRODUCTOS del Mercado Seleccionado -->
+                <aside id="products-sidebar" class="xl:col-span-4 xl:sticky xl:top-24 rounded-3xl bg-woodDark-900/95 border border-kene-amber/35 shadow-2xl overflow-hidden">
+                    <div class="h-1.5 w-full bg-gradient-to-r from-kene-magenta via-kene-amber to-selva-500"></div>
+                    <div class="p-5 border-b border-kene-amber/20 bg-woodDark-950/70">
+                        <p class="text-[11px] font-black uppercase tracking-widest text-kene-amber flex items-center gap-2">
+                            <i class="fa-solid fa-basket-shopping text-kene-rose"></i>
+                            <span data-i18n="sidebarProductsLabel">PRODUCTOS</span>
+                        </p>
+                        <h3 id="sidebar-market-title" class="font-serif font-black text-xl text-white mt-0.5 leading-snug">
+                            Belén (Pasaje Paquito)
+                        </h3>
+                    </div>
+                    <div id="sidebar-products-list" class="p-4 space-y-3.5">
+                        <!-- Se inyecta dinámicamente con JavaScript -->
+                    </div>
+                </aside>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 2: CATÁLOGO DE ARTESANÍAS
+         (Ordenado de menor a mayor precio con modal de detalle ampliado)
+         ====================================================================== -->
+    <section id="galeria-artesanias" class="py-16 border-t border-kene-amber/25 bg-woodDark-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-kene-amber/20 text-kene-yellow border border-kene-amber/40 shadow-sm">
+                    <i class="fa-solid fa-shapes"></i>
+                    <span data-i18n="catalogBadge">Catálogo Ordenado por Precio</span>
+                </span>
+                <h2 class="font-serif font-black text-3xl sm:text-4xl text-white tracking-tight" data-i18n="catalogTitle">
+                    Artesanías de Iquitos: Del Más Barato al Más Caro
+                </h2>
+                <p class="text-sm sm:text-base text-llanchama-200/85 leading-relaxed" data-i18n="catalogSubtitle">
+                    Explora las artesanías ordenadas de menor a mayor precio; debajo de cada imagen encontrarás su precio y el lugar exacto donde adquirirla. Haz clic en cualquier pieza para ver su detalle ampliado.
+                </p>
+            </div>
+
+            <!-- Cuadrícula con las 6 Artesanías Típicas -->
+            <div id="crafts-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Se inyecta dinámicamente -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 3: CONSEJOS AL VIAJERO
+         ====================================================================== -->
+    <section id="consejos-viajero" class="py-16 border-t border-kene-amber/25 bg-woodDark-900/75">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+                <span class="text-xs font-black uppercase tracking-wider text-kene-yellow" data-i18n="tipsBadge">Recomendaciones Clave del Viajero</span>
+                <h2 class="font-serif font-black text-2xl sm:text-3xl text-white" data-i18n="tipsTitle">Consejos para Comprar con Seguridad y Apoyo al Artesano</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+                <!-- Consejo 1: Efectivo -->
+                <div class="p-7 rounded-3xl bg-woodDark-950/90 border border-kene-amber/35 flex flex-col justify-between shadow-2xl relative overflow-hidden group">
+                    <div class="space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-kene-amber/20 text-kene-yellow flex items-center justify-center text-2xl border border-kene-amber/40 shadow-inner group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-money-bill-wave"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-white" data-i18n="tip1Title">Lleva Efectivo en Soles</h3>
+                        <p class="text-xs sm:text-sm text-llanchama-200/90 leading-relaxed" data-i18n="tip1Desc">
+                            En mercados tradicionales y comunidades nativas no aceptan tarjetas. Lleva billetes pequeños (S/ 10, S/ 20) para facilitar tus compras.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Consejo 2: Compra Sostenible -->
+                <div class="p-7 rounded-3xl bg-woodDark-950/90 border border-kene-magenta/35 flex flex-col justify-between shadow-2xl relative overflow-hidden group">
+                    <div class="space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-kene-magenta/20 text-kene-rose flex items-center justify-center text-2xl border border-kene-magenta/40 shadow-inner group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-white" data-i18n="tip2Title">Compra Sostenible</h3>
+                        <p class="text-xs sm:text-sm text-llanchama-200/90 leading-relaxed" data-i18n="tip2Desc">
+                            Evita adquirir piezas hechas con plumas de aves exóticas protegidas, pieles o caparazones. Prefiere semillas de huayruro, chambira y madera certificada.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Consejo 3: Trato Directo -->
+                <div class="p-7 rounded-3xl bg-woodDark-950/90 border border-selva-500/35 flex flex-col justify-between shadow-2xl relative overflow-hidden group">
+                    <div class="space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-selva-500/20 text-selva-400 flex items-center justify-center text-2xl border border-selva-500/40 shadow-inner group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-hands-holding-circle"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-white" data-i18n="tip3Title">Trato Directo con el Artesano</h3>
+                        <p class="text-xs sm:text-sm text-llanchama-200/90 leading-relaxed" data-i18n="tip3Desc">
+                            Pregunta por el significado de cada diseño Kené o semilla; cada pieza lleva horas de recolección en la selva y tradición ancestral.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         FOOTER CULTURAL
+         ====================================================================== -->
+    <footer class="border-t border-kene-amber/25 bg-woodDark-950 py-14 text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <div class="flex items-center justify-center gap-2.5 text-kene-yellow font-serif font-black text-2xl tracking-wider artisan-glow">
+                <i class="fa-solid fa-feather-pointed text-kene-rose"></i>
+                <span>IQUITOS ARTE AMAZÓNICO</span>
+            </div>
+            <p class="text-xs sm:text-sm text-llanchama-200/75 max-w-xl mx-auto leading-relaxed" data-i18n="footerText">
+                Guía cultural y turística de artesanías en Iquitos, Loreto - Perú. Precios referenciales sujetos a tamaño y detalle de cada obra.
+            </p>
+            <div class="text-[11px] text-llanchama-200/50 pt-4 border-t border-woodDark-800 flex flex-wrap items-center justify-center gap-3">
+                <span data-i18n="footerCultures">Artesanías auténticas de la Amazonía Peruana • Shipibo-Konibo • Bora • Kukama • Yagua</span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-woodDark-900 border border-kene-amber/20 text-llanchama-200/75">
+                    <i class="fa-solid fa-cloud-sun text-kene-amber"></i>
+                    <span>30°C, Iquitos, nublado</span>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================================
+         MODAL INTERACTIVO PARA VER DETALLES AMPLIADOS DE CADA ARTESANÍA
+         ====================================================================== -->
+    <div id="craftModal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-woodDark-950 border border-kene-yellow/50 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl animate-fade-in text-left">
+            <div class="relative h-64 sm:h-80 w-full bg-woodDark-900 overflow-hidden">
+                <img id="modalImg" src="" alt="" class="w-full h-full object-cover">
+                <button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/70 text-white hover:bg-kene-magenta transition flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+                <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2">
+                    <span id="modalBadge" class="px-3.5 py-1.5 rounded-full text-xs font-black bg-woodDark-950/95 text-kene-yellow border border-kene-yellow/50 shadow"></span>
+                    <span id="modalPrice" class="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950 font-black text-sm shadow-xl"></span>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-4">
+                <h3 id="modalTitle" class="font-serif font-black text-2xl text-white"></h3>
+                <p id="modalDesc" class="text-sm text-llanchama-200/90 leading-relaxed"></p>
+
+                <div class="rounded-2xl bg-woodDark-900/90 border border-kene-amber/25 p-4 space-y-2.5 text-xs sm:text-sm">
+                    <div class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-seedling text-selva-400 mt-1 shrink-0"></i>
+                        <div>
+                            <strong class="text-kene-yellow" data-i18n="modalMaterialsLabel">Materiales:</strong>
+                            <span id="modalMaterials" class="text-llanchama-200"></span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-location-dot text-kene-rose mt-1 shrink-0"></i>
+                        <div>
+                            <strong class="text-kene-yellow" data-i18n="modalWhereLabel">Lugar exacto:</strong>
+                            <span id="modalWhere" class="text-llanchama-200"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex justify-end">
+                    <button onclick="closeModal()" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-kene-magenta to-paloSangre-600 hover:from-kene-rose hover:to-paloSangre-500 text-white font-bold text-xs transition shadow-lg" data-i18n="modalCloseBtn">
+                        Cerrar detalle
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         MODAL DE ADMINISTRADOR: LOGIN E INSCRIPCIÓN DE EMPRENDIMIENTOS
+         ====================================================================== -->
+    <div id="adminModal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-woodDark-950 border border-kene-amber/50 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl my-8 text-left">
+            <!-- Barra superior Kené -->
+            <div class="h-1.5 w-full bg-gradient-to-r from-kene-magenta via-kene-amber to-selva-500"></div>
+
+            <!-- Cabecera del Modal Admin -->
+            <div class="px-6 py-4 bg-woodDark-900/90 border-b border-kene-amber/25 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-kene-amber/20 text-kene-yellow flex items-center justify-center border border-kene-amber/40">
+                        <i class="fa-solid fa-user-shield text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif font-black text-lg sm:text-xl text-white">Panel de Administrador</h3>
+                        <p class="text-[11px] text-llanchama-200/80">Inscripción y gestión de emprendimientos artesanales</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminModal()" class="w-9 h-9 rounded-full bg-woodDark-800 text-llanchama-200 hover:bg-kene-magenta hover:text-white transition flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- VISTA 1: LOGIN DE ADMINISTRADOR -->
+            <div id="adminLoginView" class="p-6 sm:p-8 space-y-5">
+                <div class="rounded-2xl bg-woodDark-900/80 border border-kene-amber/25 p-4 text-xs text-llanchama-200 flex items-start gap-3">
+                    <i class="fa-solid fa-key text-kene-yellow mt-0.5"></i>
+                    <div>
+                        <p class="font-bold text-white mb-0.5">Acceso exclusivo para administradores</p>
+                        <p>Ingresa tus credenciales para inscribir nuevos emprendimientos artesanales en la página.</p>
+                    </div>
+                </div>
+
+                <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-kene-yellow mb-1.5" for="adminUser">Usuario</label>
+                        <input type="text" id="adminUser" required placeholder="admin" class="w-full px-4 py-2.5 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-sm focus:outline-none focus:border-kene-yellow">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-kene-yellow mb-1.5" for="adminPass">Contraseña</label>
+                        <input type="password" id="adminPass" required placeholder="••••••••" class="w-full px-4 py-2.5 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-sm focus:outline-none focus:border-kene-yellow">
+                    </div>
+                    <p id="adminLoginError" class="text-xs text-kene-rose font-bold hidden">Usuario o contraseña incorrectos.</p>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950 font-black text-sm shadow-xl hover:scale-[1.01] transition">
+                        <i class="fa-solid fa-right-to-bracket mr-1.5"></i> Iniciar Sesión como Administrador
+                    </button>
+                </form>
+            </div>
+
+            <!-- VISTA 2: FORMULARIO DE INSCRIPCIÓN DE EMPRENDIMIENTOS -->
+            <div id="adminDashboardView" class="hidden p-6 sm:p-8 space-y-6 max-h-[80vh] overflow-y-auto">
+                <div class="flex flex-wrap items-center justify-between gap-3 bg-selva-900/40 border border-selva-500/40 rounded-2xl px-4 py-3">
+                    <span class="text-xs font-bold text-selva-300 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-check text-selva-400"></i>
+                        Sesión activa: <strong class="text-white">Administrador</strong>
+                    </span>
+                    <button onclick="handleAdminLogout()" class="px-3 py-1.5 rounded-xl bg-woodDark-800 hover:bg-paloSangre-600 text-xs font-bold text-llanchama-200 hover:text-white transition">
+                        <i class="fa-solid fa-right-from-bracket mr-1"></i> Cerrar sesión
+                    </button>
+                </div>
+
+                <!-- Formulario de Inscripción -->
+                <form id="emprendimientoForm" onsubmit="handleRegisterEmprendimiento(event)" class="space-y-4">
+                    <h4 class="font-serif font-black text-lg text-kene-yellow flex items-center gap-2">
+                        <i class="fa-solid fa-store text-kene-rose"></i>
+                        <span>Inscribir Nuevo Emprendimiento</span>
+                    </h4>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empName">Nombre del Emprendimiento / Lugar *</label>
+                            <input type="text" id="empName" required placeholder="Ej. Taller Shipibo Maroti Shobo" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empBadge">Especialidad / Etiqueta *</label>
+                            <input type="text" id="empBadge" required placeholder="Ej. Telares y Cerámica • Desde S/ 20" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empCategory">Zona / Tipo *</label>
+                            <select id="empCategory" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                                <option value="mercado">Mercados Populares</option>
+                                <option value="centro">Centro / Malecón</option>
+                                <option value="comunidad">Comunidades Nativas</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empBudget">Rango de Presupuesto *</label>
+                            <select id="empBudget" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                                <option value="economico">Económico (≤ S/ 15)</option>
+                                <option value="medio">Medio (S/ 16 - S/ 40)</option>
+                                <option value="galeria">Galería (S/ 45+)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empStartPrice">Precio Mínimo (S/) *</label>
+                            <input type="number" id="empStartPrice" required min="1" value="15" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empDesc">Descripción del Emprendimiento *</label>
+                        <textarea id="empDesc" rows="2" required placeholder="Describe qué artesanías ofrecen y quiénes elaboran las piezas..." class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empPlace">Lugar / Dirección Exacta *</label>
+                            <input type="text" id="empPlace" required placeholder="Ej. Jr. Putumayo 245, Iquitos" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-llanchama-200 mb-1" for="empHours">Horario de Atención *</label>
+                            <input type="text" id="empHours" required placeholder="Ej. 09:00 AM - 07:00 PM" class="w-full px-3.5 py-2 rounded-xl bg-woodDark-900 border border-kene-amber/30 text-white text-xs sm:text-sm focus:outline-none focus:border-kene-yellow">
+                        </div>
+                    </div>
+
+                    <!-- Imagen del Emprendimiento -->
+                    <div class="rounded-2xl bg-woodDark-900/70 border border-kene-amber/25 p-4 space-y-3">
+                        <label class="block text-xs font-bold text-kene-yellow">Imagen del Emprendimiento (sube una foto o pega un enlace)</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+                            <input type="file" id="empImageFile" accept="image/*" onchange="previewEmprendimientoImage(event)" class="text-xs text-llanchama-200 file:mr-3 file:py-1.5 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-kene-amber file:text-woodDark-950 hover:file:bg-kene-yellow cursor-pointer">
+                            <input type="url" id="empImageUrl" placeholder="O pega una URL de imagen (opcional)" class="w-full px-3 py-2 rounded-xl bg-woodDark-950 border border-kene-amber/30 text-white text-xs focus:outline-none focus:border-kene-yellow">
+                        </div>
+                        <div id="empImagePreviewWrap" class="hidden items-center gap-3 pt-1">
+                            <img id="empImagePreview" src="" alt="Vista previa" class="w-20 h-14 object-cover rounded-xl border border-kene-amber/40">
+                            <span class="text-[11px] text-selva-300 font-semibold">Imagen lista para publicar</span>
+                        </div>
+                    </div>
+
+                    <!-- Productos y Precios Dinámicos -->
+                    <div class="rounded-2xl bg-woodDark-900/70 border border-kene-amber/25 p-4 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <label class="text-xs font-bold text-kene-yellow">Productos y Precios (Menor a Mayor)</label>
+                            <button type="button" onclick="addProductRow()" class="px-3 py-1 rounded-lg bg-selva-600 hover:bg-selva-500 text-white text-[11px] font-bold transition">
+                                <i class="fa-solid fa-plus mr-1"></i> Agregar producto
+                            </button>
+                        </div>
+                        <div id="empProductsContainer" class="space-y-2">
+                            <!-- Filas dinámicas de productos -->
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-kene-magenta via-paloSangre-600 to-kene-amber text-white font-black text-sm shadow-xl hover:scale-[1.01] transition">
+                        <i class="fa-solid fa-paper-plane mr-1.5"></i> Inscribir Emprendimiento en la Página
+                    </button>
+                </form>
+
+                <!-- Lista de emprendimientos inscritos por el administrador -->
+                <div class="border-t border-kene-amber/25 pt-5 space-y-3">
+                    <h4 class="font-serif font-bold text-sm text-white flex items-center justify-between">
+                        <span>Emprendimientos Inscritos (<span id="customEmpCount">0</span>)</span>
+                    </h4>
+                    <div id="customEmpList" class="space-y-2">
+                        <!-- Se llena dinámicamente -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         JAVASCRIPT CON DATOS EXACTOS, FOTOS REALES Y MULTI-IDIOMA
+         ====================================================================== -->
+    <script>
+        let currentLang = 'es';
+        let currentCategory = 'all';
+        let currentCraftFilter = 'all';
+        let currentBudget = 'all';
+        let selectedPlaceId = 'belen';
+
+        // Traducciones completas de la interfaz (ES / EN / PT)
+        const uiTranslations = {
+            es: {
+                pageTitle: "IQUITOS ARTE | Ruta Artesanal Amazónica - Guía Oficial del Viajero",
+                tagline: "Ruta Artesanal Amazónica",
+                navPlaces: "Lugares y Precios",
+                navGallery: "Galería de Artesanías",
+                navTips: "Consejos al Viajero",
+                heroBadge: "Guía Oficial del Viajero • Loreto, Perú",
+                heroTitle: "Descubre el Color y el Alma de la Selva en Cada Artesanía de Iquitos",
+                heroDesc: "Explora los mercados tradicionales, bulevares y comunidades nativas (Bora, Shipibo-Konibo, Kukama y Yagua). Conoce dónde comprar piezas auténticas ordenadas del más barato al más caro y consulta abajo los productos y precios.",
+                btnHeroPlaces: "Ver Lugares y Precios",
+                btnHeroGallery: "Ver Galería de Artesanías",
+                showcaseBadge: "✨ Pieza Emblemática",
+                showcaseTitle: "Tejidos con Alma Amazónica",
+                showcaseDesc: "\"Textiles tejidos con el alma de la Amazonía\" • Telares pintados y bordados a mano con diseños sagrados Kené.",
+                feat1Title: "Culturas Vivas",
+                feat1: "Telares pintados a mano con tintes naturales y diseños geométricos Kené.",
+                feat2Title: "Amazonía Peruana",
+                feat2: "Tejidos en fibra de chambira, cestería y máscaras ceremoniales en llanchama.",
+                feat3Title: "Biojoyería y Maderas",
+                feat3: "Collares de huayruro, tallas en palo sangre y cerbatanas tradicionales.",
+                placesBadge: "Ordenado de Menor a Mayor Precio",
+                placesTitle: "¿Dónde Comprar Artesanías en Iquitos? (Más Barato a Más Caro)",
+                placesSubtitle: "Organizado desde las opciones más económicas hasta las piezas de galería. Selecciona un mercado para ver sus productos destacados en el panel lateral.",
+                marketsTab: "MERCADOS",
+                chipAll: "Todos",
+                chipSeeds: "Semillas",
+                chipTagua: "Talla Tagua",
+                chipWeavings: "Tejidos",
+                chipBasketry: "Cestería",
+                chipPaintScales: "Pintura/Escamas",
+                sidebarProductsLabel: "PRODUCTOS",
+                categoryLabel: "Categoría:",
+                availableInLabel: "Disponible en:",
+                btnViewMarketProducts: "Ver Productos de este Mercado",
+                btnViewFeaturedProducts: "Ver Productos Destacados de este Mercado",
+                filterLocationLabel: "Zona / Tipo:",
+                filterBudgetLabel: "Presupuesto:",
+                filterAll: "Todos (Menor a Mayor)",
+                filterCenter: "Centro / Malecón",
+                filterMarkets: "Mercados Populares",
+                filterCommunities: "Comunidades Nativas",
+                budAll: "Todos",
+                budEco: "Económico (≤ S/ 15)",
+                budMed: "Medio (S/ 16 - S/ 40)",
+                budGal: "Galería (S/ 45+)",
+                noPlacesFound: "No hay lugares para la combinación de filtros seleccionada. Prueba con \"Todos\".",
+                productsHeader: "Productos y Precios (Menor a Mayor):",
+                exactPlaceLabel: "Lugar:",
+                scheduleLabel: "Horario:",
+                btnViewPlaceGallery: "Ver piezas de este lugar en la Galería",
+                catalogBadge: "Catálogo Ordenado por Precio",
+                catalogTitle: "Artesanías de Iquitos: Del Más Barato al Más Caro",
+                catalogSubtitle: "Explora las artesanías ordenadas de menor a mayor precio; debajo de cada imagen encontrarás su precio y el lugar exacto donde adquirirla. Haz clic en cualquier pieza para ver su detalle ampliado.",
+                priceLabel: "Precio:",
+                exactLocationLabel: "Lugar exacto:",
+                btnViewDetail: "Ver detalle",
+                tipsBadge: "Recomendaciones Clave del Viajero",
+                tipsTitle: "Consejos para Comprar con Seguridad y Apoyo al Artesano",
+                tip1Title: "Lleva Efectivo en Soles",
+                tip1Desc: "En mercados tradicionales y comunidades nativas no aceptan tarjetas. Lleva billetes pequeños (S/ 10, S/ 20) para facilitar tus compras.",
+                tip2Title: "Compra Sostenible",
+                tip2Desc: "Evita adquirir piezas hechas con plumas de aves exóticas protegidas, pieles o caparazones. Prefiere semillas de huayruro, chambira y madera certificada.",
+                tip3Title: "Trato Directo con el Artesano",
+                tip3Desc: "Pregunta por el significado de cada diseño Kené o semilla; cada pieza lleva horas de recolección en la selva y tradición ancestral.",
+                footerText: "Guía cultural y turística de artesanías en Iquitos, Loreto - Perú. Precios referenciales sujetos a tamaño y detalle de cada obra.",
+                footerCultures: "Artesanías auténticas de la Amazonía Peruana • Shipibo-Konibo • Bora • Kukama • Yagua",
+                modalMaterialsLabel: "Materiales:",
+                modalWhereLabel: "Lugar exacto:",
+                modalCloseBtn: "Cerrar detalle"
+            },
+            en: {
+                pageTitle: "IQUITOS ARTE | Amazonian Artisan Route - Official Traveler Guide",
+                tagline: "Amazonian Artisan Route",
+                navPlaces: "Places & Prices",
+                navGallery: "Crafts Gallery",
+                navTips: "Traveler Tips",
+                heroBadge: "Official Traveler Guide • Loreto, Peru",
+                heroTitle: "Discover the Color and Soul of the Jungle in Every Iquitos Handicraft",
+                heroDesc: "Explore traditional markets, boulevards, and native communities (Bora, Shipibo-Konibo, Kukama, and Yagua). Discover authentic crafts sorted from cheapest to gallery-grade with verified prices below.",
+                btnHeroPlaces: "View Places & Prices",
+                btnHeroGallery: "View Crafts Gallery",
+                showcaseBadge: "✨ Iconic Piece",
+                showcaseTitle: "Textiles with Amazonian Soul",
+                showcaseDesc: "\"Textiles woven with the soul of the Amazon\" • Hand-painted and embroidered looms with sacred Kené geometric patterns.",
+                feat1Title: "Living Cultures",
+                feat1: "Hand-painted textiles with natural dyes and geometric Kené designs.",
+                feat2Title: "Peruvian Amazon",
+                feat2: "Chambira palm weavings, basketry, and llanchama ceremonial bark masks.",
+                feat3Title: "Biojewelry & Woods",
+                feat3: "Huayruro seed necklaces, bloodwood carvings, and traditional blowguns.",
+                placesBadge: "Sorted from Lowest to Highest Price",
+                placesTitle: "Where to Buy Crafts in Iquitos? (Cheapest to Most Expensive)",
+                placesSubtitle: "Organized from budget options to fine gallery pieces. Select a market to view its featured products in the side panel.",
+                marketsTab: "MARKETS",
+                chipAll: "All",
+                chipSeeds: "Seeds",
+                chipTagua: "Tagua Carving",
+                chipWeavings: "Weavings",
+                chipBasketry: "Basketry",
+                chipPaintScales: "Painting/Scales",
+                sidebarProductsLabel: "PRODUCTS",
+                categoryLabel: "Category:",
+                availableInLabel: "Available at:",
+                btnViewMarketProducts: "View Products from this Market",
+                btnViewFeaturedProducts: "View Featured Products from this Market",
+                filterLocationLabel: "Zone / Type:",
+                filterBudgetLabel: "Budget:",
+                filterAll: "All (Lowest to Highest)",
+                filterCenter: "Downtown / Boardwalk",
+                filterMarkets: "Popular Markets",
+                filterCommunities: "Native Communities",
+                budAll: "All",
+                budEco: "Budget (≤ S/ 15)",
+                budMed: "Mid-range (S/ 16 - S/ 40)",
+                budGal: "Gallery (S/ 45+)",
+                noPlacesFound: "No places match the selected filter combination. Try selecting \"All\".",
+                productsHeader: "Products & Prices (Lowest to Highest):",
+                exactPlaceLabel: "Location:",
+                scheduleLabel: "Hours:",
+                btnViewPlaceGallery: "View related crafts in the Gallery",
+                catalogBadge: "Catalog Sorted by Price",
+                catalogTitle: "Iquitos Handicrafts: From Lowest to Highest Price",
+                catalogSubtitle: "Browse iconic handicrafts sorted from lowest to highest price; below each photo you'll find its price and exact buying spot. Click any piece to view enlarged details.",
+                priceLabel: "Price:",
+                exactLocationLabel: "Exact location:",
+                btnViewDetail: "View details",
+                tipsBadge: "Key Traveler Recommendations",
+                tipsTitle: "Tips for Safe Shopping and Supporting Local Artisans",
+                tip1Title: "Carry Cash in Peruvian Soles",
+                tip1Desc: "Traditional markets and native villages do not accept cards. Carry small bills (S/ 10, S/ 20) for easy shopping.",
+                tip2Title: "Sustainable Shopping",
+                tip2Desc: "Avoid pieces made from protected bird feathers, reptile skins, or shells. Prefer wild seeds, chambira fiber, and certified timber.",
+                tip3Title: "Direct Connection with Artisans",
+                tip3Desc: "Ask about the meaning behind Kené patterns or seeds; each piece represents hours of forest harvesting and ancestral tradition.",
+                footerText: "Cultural & travel guide for handicrafts in Iquitos, Loreto - Peru. Reference prices subject to piece size and craftsmanship.",
+                footerCultures: "Authentic handicrafts from the Peruvian Amazon • Shipibo-Konibo • Bora • Kukama • Yagua",
+                modalMaterialsLabel: "Materials:",
+                modalWhereLabel: "Exact location:",
+                modalCloseBtn: "Close details"
+            },
+            pt: {
+                pageTitle: "IQUITOS ARTE | Rota Artesanal Amazônica - Guia Oficial do Viajante",
+                tagline: "Rota Artesanal Amazônica",
+                navPlaces: "Lugares e Preços",
+                navGallery: "Galeria de Artesanatos",
+                navTips: "Dicas ao Viajante",
+                heroBadge: "Guia Oficial do Viajante • Loreto, Peru",
+                heroTitle: "Descubra a Cor e a Alma da Selva em Cada Artesanato de Iquitos",
+                heroDesc: "Explore mercados tradicionais, calçadões e comunidades nativas (Bora, Shipibo-Konibo, Kukama e Yagua). Saiba onde comprar peças autênticas ordenadas do mais barato ao mais caro com preços detalhados.",
+                btnHeroPlaces: "Ver Lugares e Preços",
+                btnHeroGallery: "Ver Galeria de Artesanatos",
+                showcaseBadge: "✨ Peça Emblemática",
+                showcaseTitle: "Tecidos com Alma Amazônica",
+                showcaseDesc: "\"Tecidos com a alma da Amazônia\" • Teares pintados e bordados à mão com desenhos geométricos sagrados Kené.",
+                feat1Title: "Culturas Vivas",
+                feat1: "Tecidos pintados à mão com tinturas naturais e desenhos geométricos Kené.",
+                feat2Title: "Amazônia Peruana",
+                feat2: "Fibras de chambira, cestaria e máscaras cerimoniais em casca de llanchama.",
+                feat3Title: "Biojoias e Madeiras",
+                feat3: "Colares de tento/huayruro, esculturas em pau-sangue e zarabatanas tradicionais.",
+                placesBadge: "Ordenado do Menor para o Maior Preço",
+                placesTitle: "Onde Comprar Artesanatos em Iquitos? (Do Mais Barato ao Mais Caro)",
+                placesSubtitle: "Organizado desde opções econômicas até peças nobres de galeria. Selecione um mercado para ver seus produtos em destaque no painel lateral.",
+                marketsTab: "MERCADOS",
+                chipAll: "Todos",
+                chipSeeds: "Sementes",
+                chipTagua: "Entalhe Jarina",
+                chipWeavings: "Tecelagem",
+                chipBasketry: "Cestaria",
+                chipPaintScales: "Pintura/Escamas",
+                sidebarProductsLabel: "PRODUTOS",
+                categoryLabel: "Categoria:",
+                availableInLabel: "Disponível em:",
+                btnViewMarketProducts: "Ver Produtos deste Mercado",
+                btnViewFeaturedProducts: "Ver Produtos em Destaque deste Mercado",
+                filterLocationLabel: "Zona / Tipo:",
+                filterBudgetLabel: "Orçamento:",
+                filterAll: "Todos (Menor para Maior)",
+                filterCenter: "Centro / Calçadão",
+                filterMarkets: "Mercados Populares",
+                filterCommunities: "Comunidades Nativas",
+                budAll: "Todos",
+                budEco: "Econômico (≤ S/ 15)",
+                budMed: "Médio (S/ 16 - S/ 40)",
+                budGal: "Galeria (S/ 45+)",
+                noPlacesFound: "Nenhum local corresponde aos filtros selecionados. Tente selecionar \"Todos\".",
+                productsHeader: "Produtos e Preços (Menor para Maior):",
+                exactPlaceLabel: "Local:",
+                scheduleLabel: "Horário:",
+                btnViewPlaceGallery: "Ver peças deste local na Galeria",
+                catalogBadge: "Catálogo Ordenado por Preço",
+                catalogTitle: "Artesanatos de Iquitos: Do Mais Barato ao Mais Caro",
+                catalogSubtitle: "Conheça os artesanatos ordenados do menor para o maior preço; abaixo de cada imagem você encontrará o preço e o local exato. Clique em qualquer peça para ver detalhes ampliados.",
+                priceLabel: "Preço:",
+                exactLocationLabel: "Local exato:",
+                btnViewDetail: "Ver detalhes",
+                tipsBadge: "Recomendações-Chave do Viajante",
+                tipsTitle: "Dicas para Comprar com Segurança e Apoiar o Artesão",
+                tip1Title: "Leve Dinheiro em Soles",
+                tip1Desc: "Mercados tradicionais e comunidades nativas não aceitam cartões. Leve cédulas pequenas (S/ 10, S/ 20) para facilitar o troco.",
+                tip2Title: "Compra Consciente e Sustentável",
+                tip2Desc: "Evite peças feitas com penas de aves silvestres protegidas, peles ou carapaças. Prefira sementes de huayruro, fibras de chambira e madeiras certificadas.",
+                tip3Title: "Trato Direto com o Artesão",
+                tip3Desc: "Pergunte sobre os significados dos desenhos Kené ou das sementes; cada peça envolve horas de colheita na selva e sabedoria ancestral.",
+                footerText: "Guia cultural e turístico de artesanato em Iquitos, Loreto - Peru. Preços de referência sujeitos ao tamanho e detalhe de cada obra.",
+                footerCultures: "Artesanatos autênticos da Amazônia Peruana • Shipibo-Konibo • Bora • Kukama • Yagua",
+                modalMaterialsLabel: "Materiais:",
+                modalWhereLabel: "Local exato:",
+                modalCloseBtn: "Fechar detalhes"
+            }
+        };
+
+        // ======================================================================
+        // LOS 6 LUGARES EXACTOS CON PRECIOS, FOTOS REALES Y TRADUCCIÓN COMPLETA
+        // ======================================================================
+        const artisanPlaces = [
+            {
+                number: 1,
+                id: "belen",
+                shortName: "Belén",
+                sidebarTitle: {
+                    es: "Belén (Pasaje Paquito)",
+                    en: "Belén (Pasaje Paquito)",
+                    pt: "Belén (Pasaje Paquito)"
+                },
+                name: {
+                    es: "Mercado de Belén (Pasaje Paquito)",
+                    en: "Belén Market (Pasaje Paquito)",
+                    pt: "Mercado de Belén (Pasaje Paquito)"
+                },
+                badge: {
+                    es: "Opción Más Económica #1",
+                    en: "Most Affordable #1",
+                    pt: "Opção Mais Econômica #1"
+                },
+                subtitleInfo: {
+                    es: "Opción Más Económica - Directo Fabricante",
+                    en: "Most Affordable - Direct from Makers",
+                    pt: "Opção Mais Econômica - Direto do Fabricante"
+                },
+                tagColor: "bg-kene-magenta text-white",
+                category: "mercado",
+                craftTags: ["semillas", "tagua", "cesteria", "pintura-escamas"],
+                budget: "economico",
+                startPrice: 5,
+                imageUrl: "images/pasaje-paquito-belen.jpg",
+                description: {
+                    es: "El punto más económico de la ciudad para conseguir amuletos de semillas, cestería rústica en tamshi y artesanía utilitaria recolectada de comunidades ribereñas.",
+                    en: "The most affordable spot in the city for seed amulets, rustic tamshi basketry, and utilitarian crafts gathered from riverside communities.",
+                    pt: "O ponto mais econômico da cidade para encontrar amuletos de sementes, cestaria rústica em tamshi e artesanato utilitário de comunidades ribeirinhas."
+                },
+                place: {
+                    es: "Zona Belén, Calle de Paquito",
+                    en: "Lower Belén District, Pasaje Paquito",
+                    pt: "Zona Baixa de Belén, Pasaje Paquito"
+                },
+                hours: "06:30 AM - 02:00 PM",
+                products: [
+                    {
+                        name: {
+                            es: "Amuletos y Talismanes Semillas Protectoras",
+                            en: "Protective Seed Amulets & Talismans",
+                            pt: "Amuletos e Talismãs de Sementes Protetoras"
+                        },
+                        categoryLabel: { es: "Semillas", en: "Seeds", pt: "Sementes" },
+                        craftType: "semillas",
+                        iconType: "seeds",
+                        price: "S/ 5 - S/ 20"
+                    },
+                    {
+                        name: {
+                            es: "Imanes y Llaveros Tagua",
+                            en: "Tagua Magnets & Keychains",
+                            pt: "Ímãs e Chaveiros de Jarina (Tagua)"
+                        },
+                        categoryLabel: { es: "Tagua", en: "Tagua", pt: "Jarina (Tagua)" },
+                        craftType: "tagua",
+                        iconType: "tagua",
+                        price: "S/ 5 - S/ 18"
+                    },
+                    {
+                        name: {
+                            es: "Pulseras y aretes de escamas de paiche",
+                            en: "Paiche Fish-Scale Bracelets & Earrings",
+                            pt: "Pulseiras e Brincos de Escamas de Pirarucu"
+                        },
+                        categoryLabel: { es: "Escamas de Paiche", en: "Paiche Scales", pt: "Escamas de Pirarucu" },
+                        craftType: "pintura-escamas",
+                        iconType: "scales",
+                        price: "S/ 15 - S/ 35"
+                    },
+                    {
+                        name: {
+                            es: "Canastas y abanicos tejidos en tamshi y palma",
+                            en: "Tamshi and palm woven baskets & fans",
+                            pt: "Cestas e leques tecidos em tamshi e palmeira"
+                        },
+                        categoryLabel: { es: "Cestería", en: "Basketry", pt: "Cestaria" },
+                        craftType: "cesteria",
+                        iconType: "basket",
+                        price: "S/ 12 - S/ 35"
+                    }
+                ]
+            },
+            {
+                number: 2,
+                id: "boulevard",
+                shortName: "Malecón Tarapacá",
+                sidebarTitle: {
+                    es: "Boulevard Malecón Tarapacá",
+                    en: "Malecón Tarapacá Boulevard",
+                    pt: "Boulevard Malecón Tarapacá"
+                },
+                name: {
+                    es: "Boulevard Malecón Tarapacá",
+                    en: "Malecón Tarapacá Boulevard",
+                    pt: "Boulevard Malecón Tarapacá"
+                },
+                badge: {
+                    es: "Paseo Fluvial #2",
+                    en: "Riverside Walk #2",
+                    pt: "Calçadão Fluvial #2"
+                },
+                subtitleInfo: {
+                    es: "Paseo Fluvial - Variedad",
+                    en: "Riverside Walk - Variety",
+                    pt: "Calçadão Fluvial - Variedade"
+                },
+                tagColor: "bg-kene-amber text-woodDark-950",
+                category: "centro",
+                craftTags: ["tagua", "pintura-escamas", "semillas"],
+                budget: "economico",
+                startPrice: 8,
+                imageUrl: "images/boulevard-malecon-tarapaca.jpg",
+                description: {
+                    es: "Paseo frente al río ideal para comprar detalles pequeños y económicos como llaveros en tagua, pulseras de escamas de paiche y pinturas en corteza.",
+                    en: "Riverside promenade ideal for small, affordable gifts such as tagua nut keychains, paiche fish-scale bracelets, and bark paintings.",
+                    pt: "Calçadão à beira-rio ideal para comprar lembranças pequenas e econômicas como chaveiros de jarina (tagua), pulseiras de escamas de pirarucu e pinturas em casca."
+                },
+                place: {
+                    es: "Centro Histórico, Frente al Río Itaya",
+                    en: "Historic Center, Facing the Itaya River",
+                    pt: "Centro Histórico, Em Frente ao Rio Itaya"
+                },
+                hours: "10:00 AM - 10:00 PM",
+                products: [
+                    {
+                        name: {
+                            es: "Imanes y llaveros tallados en tagua (marfil vegetal)",
+                            en: "Carved tagua (vegetable ivory) magnets & keychains",
+                            pt: "Ímãs e chaveiros entalhados em jarina (marfim vegetal)"
+                        },
+                        categoryLabel: { es: "Talla Tagua", en: "Tagua Carving", pt: "Entalhe Jarina" },
+                        craftType: "tagua",
+                        iconType: "tagua",
+                        price: "S/ 8 - S/ 18"
+                    },
+                    {
+                        name: {
+                            es: "Pulseras y aretes de escamas de paiche",
+                            en: "Paiche fish-scale bracelets & earrings",
+                            pt: "Pulseiras e brincos de escamas de pirarucu"
+                        },
+                        categoryLabel: { es: "Escamas de Paiche", en: "Paiche Scales", pt: "Escamas de Pirarucu" },
+                        craftType: "pintura-escamas",
+                        iconType: "scales",
+                        price: "S/ 15 - S/ 35"
+                    },
+                    {
+                        name: {
+                            es: "Atrapasueños con semillas y plumas de muda",
+                            en: "Dreamcatchers with seeds and molted feathers",
+                            pt: "Filtros dos sonhos com sementes e penas naturais"
+                        },
+                        categoryLabel: { es: "Semillas", en: "Seeds", pt: "Sementes" },
+                        craftType: "semillas",
+                        iconType: "seeds",
+                        price: "S/ 25 - S/ 55"
+                    },
+                    {
+                        name: {
+                            es: "Pintura en corteza de llanchama",
+                            en: "Llanchama tree-bark painting",
+                            pt: "Pintura em casca de llanchama"
+                        },
+                        categoryLabel: { es: "Pintura / Llanchama", en: "Painting / Bark", pt: "Pintura / Casca" },
+                        craftType: "pintura-escamas",
+                        iconType: "paint",
+                        price: "S/ 40 - S/ 95"
+                    }
+                ]
+            },
+            {
+                number: 3,
+                id: "san-juan",
+                shortName: "San Juan",
+                sidebarTitle: {
+                    es: "Mercado de Artesanías de San Juan",
+                    en: "San Juan Handicraft Market",
+                    pt: "Mercado de Artesanato de San Juan"
+                },
+                name: {
+                    es: "Mercado de Artesanías de San Juan",
+                    en: "San Juan Handicraft Market",
+                    pt: "Mercado de Artesanato de San Juan"
+                },
+                badge: {
+                    es: "Variedad #3",
+                    en: "Variety #3",
+                    pt: "Variedade #3"
+                },
+                subtitleInfo: {
+                    es: "Variedad y Calidad - Directo Fabricante",
+                    en: "Variety & Quality - Direct from Makers",
+                    pt: "Variedade e Qualidade - Direto do Fabricante"
+                },
+                tagColor: "bg-selva-500 text-white",
+                category: "mercado",
+                craftTags: ["semillas", "tejidos", "cesteria"],
+                budget: "economico",
+                startPrice: 10,
+                imageUrl: "images/mercado-san-juan.jpg",
+                description: {
+                    es: "El mercado artesanal más surtido de Iquitos. Ofrece precios directos de fabricante en collares de huayruro, tallados en topa, bolsos de chambira y telares.",
+                    en: "Iquitos' most well-stocked handicraft market, offering direct-from-maker prices on huayruro necklaces, balsa wood carvings, chambira bags, and textiles.",
+                    pt: "O mercado de artesanato mais variado de Iquitos. Oferece preços diretos de fabricante em colares de huayruro, esculturas em madeira topa, bolsas de chambira e teares."
+                },
+                place: {
+                    es: "Av. Abelardo Quiñones Km 4.5, San Juan",
+                    en: "Abelardo Quiñones Ave. Km 4.5, San Juan",
+                    pt: "Av. Abelardo Quiñones Km 4.5, San Juan"
+                },
+                hours: "08:00 AM - 06:30 PM",
+                products: [
+                    {
+                        name: {
+                            es: "Collar de semillas de huayruro y achira",
+                            en: "Huayruro and achira seed necklace",
+                            pt: "Colar de sementes de huayruro e achira"
+                        },
+                        categoryLabel: { es: "Semillas", en: "Seeds", pt: "Sementes" },
+                        craftType: "semillas",
+                        iconType: "seeds",
+                        price: "S/ 10 - S/ 25"
+                    },
+                    {
+                        name: {
+                            es: "Bolso tejido en fibra de chambira",
+                            en: "Handwoven chambira fiber bag",
+                            pt: "Bolsa tecida em fibra de chambira"
+                        },
+                        categoryLabel: { es: "Tejidos", en: "Weavings", pt: "Tecelagem" },
+                        craftType: "tejidos",
+                        iconType: "weaving",
+                        price: "S/ 35 - S/ 70"
+                    },
+                    {
+                        name: {
+                            es: "Telar Shipibo pintado con tintes naturales",
+                            en: "Shipibo textile painted with natural dyes",
+                            pt: "Tear Shipibo pintado com tinturas naturais"
+                        },
+                        categoryLabel: { es: "Tejidos Kené", en: "Kené Weavings", pt: "Tecelagem Kené" },
+                        craftType: "tejidos",
+                        iconType: "weaving",
+                        price: "S/ 45 - S/ 120"
+                    }
+                ]
+            },
+            {
+                number: 4,
+                id: "bellavista",
+                shortName: "Bellavista Nanay",
+                sidebarTitle: {
+                    es: "Embarcadero Bellavista Nanay",
+                    en: "Bellavista Nanay River Pier",
+                    pt: "Embarcadouro Bellavista Nanay"
+                },
+                name: {
+                    es: "Embarcadero Bellavista Nanay",
+                    en: "Bellavista Nanay River Pier",
+                    pt: "Embarcadouro Bellavista Nanay"
+                },
+                badge: {
+                    es: "Puestos Fluviales #4",
+                    en: "Riverside Stalls #4",
+                    pt: "Barracas Fluviais #4"
+                },
+                subtitleInfo: {
+                    es: "Puestos Familiares • Desde S/ 16",
+                    en: "Family Stalls • From S/ 16",
+                    pt: "Barracas Familiares • A partir de S/ 16"
+                },
+                tagColor: "bg-paloSangre-600 text-white",
+                category: "mercado",
+                craftTags: ["tejidos", "tagua", "cesteria"],
+                budget: "medio",
+                startPrice: 16,
+                imageUrl: "images/embarcadero-bellavista-nanay.jpg",
+                description: {
+                    es: "Puestos familiares junto al puerto fluvial donde encontrarás accesorios tejidos en chambira, miniaturas de botes en madera y sombreros amazónicos.",
+                    en: "Family-run stalls right beside the river port featuring colorful chambira accessories, miniature wooden canoes, and Amazonian woven hats.",
+                    pt: "Barracas familiares junto ao porto fluvial onde você encontrará acessórios em chambira, miniaturas de barcos em madeira e chapéus amazônicos."
+                },
+                place: {
+                    es: "Final de Av. La Marina, ríos Nanay y Amazonas",
+                    en: "End of La Marina Ave., Nanay & Amazon Rivers",
+                    pt: "Final da Av. La Marina, rios Nanay e Amazonas"
+                },
+                hours: "08:00 AM - 05:30 PM",
+                products: [
+                    {
+                        name: {
+                            es: "Monedero y cartuchera en chambira colorida",
+                            en: "Colorful chambira coin purse & pouch",
+                            pt: "Porta-moedas e estojo em chambira colorida"
+                        },
+                        categoryLabel: { es: "Tejidos", en: "Weavings", pt: "Tecelagem" },
+                        craftType: "tejidos",
+                        iconType: "weaving",
+                        price: "S/ 16 - S/ 28"
+                    },
+                    {
+                        name: {
+                            es: "Collar de dientes vegetales (tagua) y semillas",
+                            en: "Vegetable-ivory (tagua) & seed necklace",
+                            pt: "Colar de dentes vegetais (jarina) e sementes"
+                        },
+                        categoryLabel: { es: "Talla Tagua", en: "Tagua", pt: "Jarina" },
+                        craftType: "tagua",
+                        iconType: "tagua",
+                        price: "S/ 18 - S/ 32"
+                    },
+                    {
+                        name: {
+                            es: "Sombrero tejido de fibra vegetal amazónica",
+                            en: "Amazonian natural-fiber woven hat",
+                            pt: "Chapéu tecido em fibra vegetal amazônica"
+                        },
+                        categoryLabel: { es: "Cestería", en: "Basketry", pt: "Cestaria" },
+                        craftType: "cesteria",
+                        iconType: "basket",
+                        price: "S/ 28 - S/ 55"
+                    }
+                ]
+            },
+            {
+                number: 5,
+                id: "padre-cocha",
+                shortName: "Padre Cocha",
+                sidebarTitle: {
+                    es: "Comunidad Nativa Padre Cocha",
+                    en: "Padre Cocha Native Community",
+                    pt: "Comunidade Nativa Padre Cocha"
+                },
+                name: {
+                    es: "Comunidad Nativa de Padre Cocha",
+                    en: "Padre Cocha Native Community",
+                    pt: "Comunidade Nativa de Padre Cocha"
+                },
+                badge: {
+                    es: "Piezas Ceremoniales #5",
+                    en: "Ceremonial Pieces #5",
+                    pt: "Peças Cerimoniais #5"
+                },
+                subtitleInfo: {
+                    es: "Bora & Kukama • Desde S/ 25",
+                    en: "Bora & Kukama • From S/ 25",
+                    pt: "Bora & Kukama • A partir de S/ 25"
+                },
+                tagColor: "bg-kene-amber text-woodDark-950",
+                category: "comunidad",
+                craftTags: ["tejidos", "pintura-escamas"],
+                budget: "medio",
+                startPrice: 25,
+                imageUrl: "images/comunidad-padre-cocha.jpg",
+                description: {
+                    es: "Compra directamente en la maloca indígena: desde maracas talladas en wingo y coronas de llanchama hasta grandes hamacas tejidas a mano.",
+                    en: "Buy directly inside the indigenous maloca: from carved wingo gourd maracas and llanchama crowns to large handwoven hammocks.",
+                    pt: "Compre diretamente na maloca indígena: desde maracás entalhados em cuia (wingo) e coroas de llanchama até grandes redes tecidas à mão."
+                },
+                place: {
+                    es: "Río Nanay (20 min en bote desde Bellavista)",
+                    en: "Nanay River (20 min boat from Bellavista)",
+                    pt: "Rio Nanay (20 min de barco desde Bellavista)"
+                },
+                hours: "09:00 AM - 04:30 PM",
+                products: [
+                    {
+                        name: {
+                            es: "Maraca ritual tallada en wingo (calabaza)",
+                            en: "Ritual maraca carved in wingo gourd",
+                            pt: "Maracá ritual entalhado em cuia (wingo)"
+                        },
+                        categoryLabel: { es: "Pintura / Tallado", en: "Painting / Carving", pt: "Pintura / Entalhe" },
+                        craftType: "pintura-escamas",
+                        iconType: "paint",
+                        price: "S/ 25 - S/ 45"
+                    },
+                    {
+                        name: {
+                            es: "Corona ceremonial en corteza de llanchama",
+                            en: "Ceremonial crown in llanchama tree bark",
+                            pt: "Coroa cerimonial em casca de llanchama"
+                        },
+                        categoryLabel: { es: "Pintura / Llanchama", en: "Bark Painting", pt: "Pintura / Casca" },
+                        craftType: "pintura-escamas",
+                        iconType: "paint",
+                        price: "S/ 35 - S/ 65"
+                    },
+                    {
+                        name: {
+                            es: "Hamaca tejida artesanalmente en chambira",
+                            en: "Handwoven chambira palm hammock",
+                            pt: "Rede tecida artesanalmente em chambira"
+                        },
+                        categoryLabel: { es: "Tejidos", en: "Weavings", pt: "Tecelagem" },
+                        craftType: "tejidos",
+                        iconType: "weaving",
+                        price: "S/ 150 - S/ 320"
+                    }
+                ]
+            },
+            {
+                number: 6,
+                id: "anaconda",
+                shortName: "Centro Anaconda",
+                sidebarTitle: {
+                    es: "Centro Artesanal Anaconda",
+                    en: "Anaconda Artisan Center",
+                    pt: "Centro Artesanal Anaconda"
+                },
+                name: {
+                    es: "Centro Artesanal Anaconda & Galerías",
+                    en: "Anaconda Artisan Center & Galleries",
+                    pt: "Centro Artesanal Anaconda e Galerias"
+                },
+                badge: {
+                    es: "Alta Gama y Colección #6",
+                    en: "Collector Grade #6",
+                    pt: "Alta Gama e Coleção #6"
+                },
+                subtitleInfo: {
+                    es: "Piezas de Galería • Desde S/ 50",
+                    en: "Gallery Pieces • From S/ 50",
+                    pt: "Peças de Galeria • A partir de S/ 50"
+                },
+                tagColor: "bg-kene-magenta text-white",
+                category: "centro",
+                craftTags: ["semillas", "tejidos", "pintura-escamas"],
+                budget: "galeria",
+                startPrice: 50,
+                imageUrl: "images/centro-artesanal-anaconda.jpg",
+                description: {
+                    es: "Galerías especializadas con piezas de colección de mayor valor: biojoyería en plata, cerámica Shipibo de gran formato y esculturas en palo sangre.",
+                    en: "Specialized galleries featuring collector-grade works: silver & seed biojewelry, large-format Shipibo ceramics, and bloodwood sculptures.",
+                    pt: "Galerias especializadas com peças de coleção de maior valor: biojoias em prata, cerâmica Shipibo de grande formato e esculturas em pau-sangue."
+                },
+                place: {
+                    es: "Calle Putumayo / Jr. Próspero (Plaza de Armas)",
+                    en: "Putumayo St. / Jr. Próspero (Plaza de Armas)",
+                    pt: "Rua Putumayo / Jr. Próspero (Plaza de Armas)"
+                },
+                hours: "09:00 AM - 08:30 PM",
+                products: [
+                    {
+                        name: {
+                            es: "Biojoyería fina en plata y semillas amazónicas",
+                            en: "Fine silver & Amazonian seed biojewelry",
+                            pt: "Biojoias finas em prata e sementes amazônicas"
+                        },
+                        categoryLabel: { es: "Semillas", en: "Seeds", pt: "Sementes" },
+                        craftType: "semillas",
+                        iconType: "seeds",
+                        price: "S/ 50 - S/ 140"
+                    },
+                    {
+                        name: {
+                            es: "Vasija de cerámica Shipibo-Konibo (diseño Kené)",
+                            en: "Shipibo-Konibo ceramic vessel (Kené design)",
+                            pt: "Vaso de cerâmica Shipibo-Konibo (desenho Kené)"
+                        },
+                        categoryLabel: { es: "Pintura / Kené", en: "Painting / Kené", pt: "Pintura / Kené" },
+                        craftType: "pintura-escamas",
+                        iconType: "paint",
+                        price: "S/ 60 - S/ 180"
+                    },
+                    {
+                        name: {
+                            es: "Camino de mesa bordado a mano",
+                            en: "Hand-embroidered table runner",
+                            pt: "Caminho de mesa bordado à mão"
+                        },
+                        categoryLabel: { es: "Tejidos", en: "Weavings", pt: "Tecelagem" },
+                        craftType: "tejidos",
+                        iconType: "weaving",
+                        price: "S/ 75 - S/ 160"
+                    }
+                ]
+            }
+        ];
+
+        // ======================================================================
+        // CATÁLOGO DE ARTESANÍAS: DEL MÁS BARATO AL MÁS CARO (TRILINGÜE)
+        // ======================================================================
+        const typicalCraftsGallery = [
+            {
+                number: 1,
+                id: "cesteria",
+                title: {
+                    es: "1. Cestería Amazónica en Tamshi y Palma",
+                    en: "1. Amazonian Tamshi & Palm Basketry",
+                    pt: "1. Cestaria Amazônica em Tamshi e Palmeira"
+                },
+                badge: {
+                    es: "Desde S/ 12",
+                    en: "From S/ 12",
+                    pt: "A partir de S/ 12"
+                },
+                price: "S/ 12 - S/ 35 ($3 - $10)",
+                imageUrl: "images/cesteria-tamshi.png",
+                description: {
+                    es: "Fibras flexibles trenzadas a mano por familias ribereñas.",
+                    en: "Flexible natural fibers hand-braided by riverside families.",
+                    pt: "Fibras flexíveis trançadas à mão por famílias ribeirinhas."
+                },
+                where: {
+                    es: "Mercado de Belén - Pasaje Paquito y Embarcadero Bellavista Nanay",
+                    en: "Belén Market - Pasaje Paquito & Bellavista Nanay Pier",
+                    pt: "Mercado de Belén - Pasaje Paquito e Embarcadouro Bellavista Nanay"
+                },
+                materials: {
+                    es: "Fibras de tamshi silvestre, hojas de palma irapay y tintes naturales de achiote.",
+                    en: "Wild tamshi vine fibers, irapay palm leaves, and natural achiote dyes.",
+                    pt: "Fibras de tamshi silvestre, folhas de palmeira irapay e tinturas naturais de urucum."
+                }
+            },
+            {
+                number: 2,
+                id: "biojoyeria",
+                title: {
+                    es: "2. Biojoyería de Semillas de Huayruro y Tagua",
+                    en: "2. Huayruro & Tagua Seed Biojewelry",
+                    pt: "2. Biojoias de Sementes de Huayruro e Jarina"
+                },
+                badge: {
+                    es: "Desde S/ 15",
+                    en: "From S/ 15",
+                    pt: "A partir de S/ 15"
+                },
+                price: "S/ 15 - S/ 35 ($4 - $10)",
+                imageUrl: "images/biojoyeria-huayruro.jpg",
+                description: {
+                    es: "Semillas silvestres de huayruro rojo/negro, achira y marfil vegetal.",
+                    en: "Wild red-and-black huayruro seeds, achira, and vegetable ivory.",
+                    pt: "Sementes silvestres de huayruro vermelho/preto, achira e marfim vegetal."
+                },
+                where: {
+                    es: "Boulevard Malecón Tarapacá (Frente al río Itaya, Centro Histórico)",
+                    en: "Malecón Tarapacá Boulevard (Facing Itaya River, Historic Center)",
+                    pt: "Boulevard Malecón Tarapacá (Em frente ao rio Itaya, Centro Histórico)"
+                },
+                materials: {
+                    es: "Semillas de huayruro hembra y macho, semillas de achira, tagua tallada y algodón nativo.",
+                    en: "Female & male huayruro seeds, achira seeds, carved tagua nut, and native cotton.",
+                    pt: "Sementes de huayruro fêmea e macho, sementes de achira, jarina entalhada e algodão nativo."
+                }
+            },
+            {
+                number: 3,
+                id: "bolso-chambira",
+                title: {
+                    es: "3. Bolso Tejido en Fibra de Chambira",
+                    en: "3. Handwoven Chambira Fiber Bag",
+                    pt: "3. Bolsa Tecida em Fibra de Chambira"
+                },
+                badge: {
+                    es: "Desde S/ 35",
+                    en: "From S/ 35",
+                    pt: "A partir de S/ 35"
+                },
+                price: "S/ 35 - S/ 70 ($10 - $19)",
+                imageUrl: "images/bolso-chambira.png",
+                description: {
+                    es: "Fibra natural de palma chambira teñida con cortezas y hojas.",
+                    en: "Natural chambira palm fiber dyed with forest barks and leaves.",
+                    pt: "Fibra natural de palmeira chambira tingida com cascas e folhas."
+                },
+                where: {
+                    es: "Mercado de Artesanías de San Juan (Av. Abelardo Quiñones Km 4.5)",
+                    en: "San Juan Handicraft Market (Abelardo Quiñones Ave. Km 4.5)",
+                    pt: "Mercado de Artesanato de San Juan (Av. Abelardo Quiñones Km 4.5)"
+                },
+                materials: {
+                    es: "Cogollo de palma chambira (Astrocaryum chambira) teñido con cúrcuma, huito y achiote.",
+                    en: "Chambira palm shoots (Astrocaryum chambira) dyed with turmeric, huito, and annatto.",
+                    pt: "Broto de palmeira chambira tingido com cúrcuma, jenipapo (huito) e urucum."
+                }
+            },
+            {
+                number: 4,
+                id: "llanchama",
+                title: {
+                    es: "4. Telares y Pinturas en Corteza de Llanchama",
+                    en: "4. Llanchama Tree-Bark Paintings & Textiles",
+                    pt: "4. Teares e Pinturas em Casca de Llanchama"
+                },
+                badge: {
+                    es: "Desde S/ 40",
+                    en: "From S/ 40",
+                    pt: "A partir de S/ 40"
+                },
+                price: "S/ 40 - S/ 110 ($11 - $30)",
+                imageUrl: "images/pintura-llanchama.jpg",
+                description: {
+                    es: "Corteza vegetal batida y pintada con tintes de achiote, huito y barro.",
+                    en: "Beaten tree bark painted with natural annatto, huito, and river clay dyes.",
+                    pt: "Casca vegetal batida e pintada com tinturas de urucum, jenipapo e barro."
+                },
+                where: {
+                    es: "Comunidad Nativa de Padre Cocha (Río Nanay, vía Puerto Bellavista)",
+                    en: "Padre Cocha Native Community (Nanay River, via Bellavista Port)",
+                    pt: "Comunidade Nativa de Padre Cocha (Rio Nanay, via Porto Bellavista)"
+                },
+                materials: {
+                    es: "Corteza suave batida del árbol Poulsenia armata (llanchama) y pigmentos minerales del río.",
+                    en: "Soft beaten bark from the Poulsenia armata tree (llanchama) and river mineral pigments.",
+                    pt: "Casca macia batida da árvore Poulsenia armata (llanchama) e pigmentos minerais do rio."
+                }
+            },
+            {
+                number: 5,
+                id: "palo-sangre",
+                title: {
+                    es: "5. Esculturas Talladas en Palo Sangre y Topa",
+                    en: "5. Carved Palo Sangre & Topa Wood Sculptures",
+                    pt: "5. Esculturas Entalhadas em Pau-Sangue e Topa"
+                },
+                badge: {
+                    es: "Desde S/ 45",
+                    en: "From S/ 45",
+                    pt: "A partir de S/ 45"
+                },
+                price: "S/ 45 - S/ 160 ($12 - $43)",
+                imageUrl: "images/talla-palo-sangre.jpg",
+                description: {
+                    es: "Maderas amazónicas pulidas a mano con figuras de fauna selvática.",
+                    en: "Hand-polished Amazonian woods carved into rainforest wildlife figures.",
+                    pt: "Madeiras amazônicas polidas à mão com figuras da fauna selvática."
+                },
+                where: {
+                    es: "Galerías de Jr. Próspero (Cuadra 1 y 2) y Mercado de San Juan",
+                    en: "Jr. Próspero Galleries (Blocks 1 & 2) and San Juan Market",
+                    pt: "Galerias do Jr. Próspero (Quadras 1 e 2) e Mercado de San Juan"
+                },
+                materials: {
+                    es: "Madera roja densa Palo Sangre (Brosimum rubescens) y madera ligera topa, pulidas con cera de abeja nativa.",
+                    en: "Dense red Palo Sangre wood (Brosimum rubescens) and lightweight topa wood, polished with native beeswax.",
+                    pt: "Madeira vermelha densa Pau-Sangue (Brosimum rubescens) e madeira leve topa, polidas com cera de abelha nativa."
+                }
+            },
+            {
+                number: 6,
+                id: "ceramica-kene",
+                title: {
+                    es: "6. Cerámica Ancestral con Diseños Kené",
+                    en: "6. Ancestral Ceramics with Kené Designs",
+                    pt: "6. Cerâmica Ancestral com Desenhos Kené"
+                },
+                badge: {
+                    es: "Desde S/ 60",
+                    en: "From S/ 60",
+                    pt: "A partir de S/ 60"
+                },
+                price: "S/ 60 - S/ 180 ($16 - $48)",
+                imageUrl: "images/ceramica-kene.jpg",
+                description: {
+                    es: "Arcilla amazónica, resinas naturales y pigmentos minerales.",
+                    en: "Amazonian clay, natural tree resins, and mineral pigments.",
+                    pt: "Argila amazônica, resinas naturais e pigmentos minerais."
+                },
+                where: {
+                    es: "Centro Artesanal Anaconda (Calle Putumayo / Jr. Próspero, Centro de Iquitos)",
+                    en: "Anaconda Artisan Center (Putumayo St. / Jr. Próspero, Downtown Iquitos)",
+                    pt: "Centro Artesanal Anaconda (Rua Putumayo / Jr. Próspero, Centro de Iquitos)"
+                },
+                materials: {
+                    es: "Arcilla pura de quebrada amazónica, ceniza de apacharama, pigmentos minerales y barniz natural de copal.",
+                    en: "Pure Amazonian stream clay, apacharama bark ash, mineral pigments, and natural copal resin glaze.",
+                    pt: "Argila pura de igarapé amazônico, cinza de apacharama, pigmentos minerais e verniz natural de copal."
+                }
+            }
+        ];
+
+        // ======================================================================
+        // RENDERIZADO DE LOS LUGARES Y PRECIOS (OFICIALES + INSCRITOS POR ADMIN)
+        // ======================================================================
+        function getAllPlaces() {
+            const customPlaces = JSON.parse(localStorage.getItem('iquitos_admin_places') || '[]');
+            return [...artisanPlaces, ...customPlaces].sort((a, b) => a.startPrice - b.startPrice);
+        }
+
+        function getProductIconSvg(iconType) {
+            const icons = {
+                seeds: `<svg class="w-7 h-7 text-kene-amber" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <ellipse cx="7" cy="14" rx="2.6" ry="4" transform="rotate(-18 7 14)"/>
+                    <ellipse cx="12.5" cy="9" rx="2.6" ry="4" transform="rotate(8 12.5 9)"/>
+                    <ellipse cx="17.2" cy="15" rx="2.5" ry="3.8" transform="rotate(22 17.2 15)"/>
+                </svg>`,
+                tagua: `<svg class="w-7 h-7 text-llanchama-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M12 3c4.2 1.8 6.5 5.4 6.5 9.2 0 4.3-2.9 7.8-6.5 8.8-3.6-1-6.5-4.5-6.5-8.8C5.5 8.4 7.8 4.8 12 3z" fill="currentColor" fill-opacity="0.2"/>
+                    <path d="M12 3v18M8.5 9.5c2 1 5 1 7 0"/>
+                </svg>`,
+                scales: `<svg class="w-7 h-7 text-kene-rose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4 9c3-3 6-3 8 0s5 3 8 0M4 15c3-3 6-3 8 0s5 3 8 0" stroke-linecap="round"/>
+                    <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+                </svg>`,
+                weaving: `<i class="fa-solid fa-swatchbook text-xl text-kene-yellow"></i>`,
+                basket: `<i class="fa-solid fa-basket-shopping text-xl text-selva-400"></i>`,
+                paint: `<i class="fa-solid fa-palette text-xl text-kene-cyan"></i>`
+            };
+            return icons[iconType] || `<i class="fa-solid fa-gem text-xl text-kene-yellow"></i>`;
+        }
+
+        function renderPlaces() {
+            const grid = document.getElementById('places-grid');
+            const t = uiTranslations[currentLang];
+            grid.innerHTML = '';
+
+            const allPlaces = getAllPlaces();
+            const filtered = allPlaces.filter(p => {
+                const matchCat = currentCategory === 'all' || p.category === currentCategory;
+                const matchBud = currentBudget === 'all' || p.budget === currentBudget;
+                const matchCraft = currentCraftFilter === 'all' || (p.craftTags && p.craftTags.includes(currentCraftFilter));
+                return matchCat && matchBud && matchCraft;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full py-12 text-center text-llanchama-200/80 bg-woodDark-900/40 rounded-3xl border border-kene-amber/30">
+                        <i class="fa-solid fa-store-slash text-3xl text-kene-yellow mb-3"></i>
+                        <p class="text-sm">${t.noPlacesFound}</p>
+                    </div>
+                `;
+                renderSidebarProducts(allPlaces);
+                return;
+            }
+
+            if (!filtered.some(p => p.id === selectedPlaceId)) {
+                selectedPlaceId = filtered[0].id;
+            }
+
+            filtered.forEach(place => {
+                const isSelected = place.id === selectedPlaceId;
+                const card = document.createElement('article');
+                card.className = `place-card rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xl relative group ${isSelected ? 'ring-2 ring-kene-yellow border-kene-yellow/70' : ''}`;
+
+                const infoText = place.subtitleInfo ? place.subtitleInfo[currentLang] : place.description[currentLang];
+                const btnText = place.id === 'belen' ? t.btnViewMarketProducts : t.btnViewFeaturedProducts;
+
+                card.innerHTML = `
+                    <div>
+                        <div class="h-1 w-full bg-gradient-to-r from-kene-magenta via-kene-amber to-selva-500"></div>
+                        <div class="relative h-44 w-full overflow-hidden bg-woodDark-950 border-b border-kene-amber/25">
+                            <img 
+                                src="${place.imageUrl}" 
+                                alt="${place.name[currentLang]}" 
+                                class="zoom-img w-full h-full object-cover object-center"
+                                loading="lazy"
+                                onerror="this.onerror=null; this.src='images/pasaje-paquito-belen.jpg';"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-woodDark-950 via-woodDark-950/25 to-transparent pointer-events-none"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-black ${place.tagColor} shadow-lg backdrop-blur-sm border border-white/20">
+                                ${place.badge[currentLang]}
+                            </span>
+                        </div>
+
+                        <div class="p-4 space-y-2.5">
+                            <h3 class="font-serif font-black text-lg text-white leading-snug">
+                                ${place.name[currentLang]}
+                            </h3>
+                            <p class="text-xs font-semibold text-kene-amber/95">
+                                ${infoText}
+                            </p>
+
+                            <div class="space-y-1.5 text-xs text-llanchama-200/90 pt-1">
+                                <p class="flex items-start gap-2">
+                                    <i class="fa-solid fa-location-dot text-kene-rose mt-0.5 shrink-0"></i>
+                                    <span class="truncate"><strong class="text-white">${t.exactPlaceLabel}</strong> ${place.place[currentLang]}</span>
+                                </p>
+                                <p class="flex items-center gap-2">
+                                    <i class="fa-regular fa-clock text-kene-yellow shrink-0"></i>
+                                    <span><strong class="text-white">${t.scheduleLabel}</strong> ${place.hours}</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-4 pb-4 pt-1">
+                        <button type="button" onclick="selectPlace('${place.id}')" class="w-full py-2.5 px-3 rounded-xl ${isSelected ? 'bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950' : 'bg-woodDark-850 hover:bg-gradient-to-r hover:from-kene-amber hover:to-kene-yellow text-kene-yellow hover:text-woodDark-950 border border-kene-amber/35'} font-black text-xs transition flex items-center justify-center gap-2 shadow-lg">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                            <span>${btnText}</span>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            renderSidebarProducts(allPlaces);
+        }
+
+        function renderSidebarProducts(allPlacesList) {
+            const allPlaces = allPlacesList || getAllPlaces();
+            const place = allPlaces.find(p => p.id === selectedPlaceId) || allPlaces[0];
+            if (!place) return;
+
+            const t = uiTranslations[currentLang];
+            const titleEl = document.getElementById('sidebar-market-title');
+            const listEl = document.getElementById('sidebar-products-list');
+            if (!titleEl || !listEl) return;
+
+            titleEl.textContent = place.sidebarTitle ? place.sidebarTitle[currentLang] : place.name[currentLang];
+
+            let productsToShow = place.products || [];
+            if (currentCraftFilter !== 'all') {
+                const matching = productsToShow.filter(prod => prod.craftType === currentCraftFilter);
+                if (matching.length > 0) productsToShow = matching;
+            }
+
+            const marketShort = place.shortName || place.name[currentLang];
+
+            listEl.innerHTML = productsToShow.slice(0, 4).map(prod => {
+                const catText = prod.categoryLabel ? prod.categoryLabel[currentLang] : 'Artesanía';
+                return `
+                    <div class="rounded-2xl bg-woodDark-950/90 border border-kene-amber/25 hover:border-kene-yellow/55 p-3.5 transition shadow-lg flex items-start gap-3.5">
+                        <div class="w-12 h-12 rounded-xl bg-woodDark-850 border border-kene-amber/30 flex items-center justify-center shrink-0 shadow-inner">
+                            ${getProductIconSvg(prod.iconType)}
+                        </div>
+                        <div class="min-w-0 flex-1 space-y-1.5">
+                            <h4 class="font-serif font-bold text-sm text-white leading-snug">
+                                ${prod.name[currentLang]}
+                            </h4>
+                            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                <span class="text-llanchama-200/85">${t.categoryLabel} <strong class="text-llanchama-100">${catText}</strong></span>
+                                <span class="font-mono font-black text-kene-yellow">${prod.price}</span>
+                            </div>
+                            <div class="pt-0.5">
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-selva-900/70 text-selva-300 border border-selva-500/35">
+                                    <i class="fa-solid fa-location-dot text-[10px]"></i>
+                                    <span>${t.availableInLabel} ${marketShort}</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function selectPlace(placeId) {
+            selectedPlaceId = placeId;
+            renderPlaces();
+            const sidebar = document.getElementById('products-sidebar');
+            if (sidebar && window.innerWidth < 1280) {
+                sidebar.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+
+        // ======================================================================
+        // RENDERIZADO DEL CATÁLOGO DE ARTESANÍAS CON MODAL INTERACTIVO
+        // ======================================================================
+        function renderCraftsGallery() {
+            const galleryGrid = document.getElementById('crafts-gallery-grid');
+            const t = uiTranslations[currentLang];
+            galleryGrid.innerHTML = '';
+
+            typicalCraftsGallery.forEach(craft => {
+                const itemCard = document.createElement('article');
+                itemCard.className = 'gallery-card rounded-3xl overflow-hidden flex flex-col justify-between shadow-2xl cursor-pointer group';
+                itemCard.onclick = () => openModal(craft);
+
+                itemCard.innerHTML = `
+                    <div>
+                        <!-- Barra Kené tricolor superior -->
+                        <div class="h-1.5 w-full bg-gradient-to-r from-kene-amber via-kene-magenta to-kene-cyan"></div>
+                        <!-- Imagen real de la artesanía con marco cálido -->
+                        <div class="relative h-64 w-full bg-woodDark-900 overflow-hidden border-b border-kene-amber/30">
+                            <img 
+                                src="${craft.imageUrl}" 
+                                alt="${craft.title[currentLang]}" 
+                                class="zoom-img w-full h-full object-cover object-center"
+                                loading="lazy"
+                                onerror="this.onerror=null; this.src='images/tejidos-alma-amazonica.png';"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-woodDark-950 via-woodDark-950/15 to-transparent shadow-[inset_0_0_32px_rgba(12,7,4,0.72)] pointer-events-none"></div>
+                            
+                            <!-- Badge de precio de inicio -->
+                            <span class="absolute top-3 left-3 px-3.5 py-1.5 rounded-full text-xs font-black bg-gradient-to-r from-kene-magenta to-paloSangre-600 text-white shadow-lg border border-white/20">
+                                ${craft.badge[currentLang]}
+                            </span>
+
+                            <div class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-kene-amber to-kene-yellow text-woodDark-950 font-black text-xs shadow-xl">
+                                ${craft.price}
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-serif font-black text-xl text-white leading-snug mb-2 group-hover:text-kene-yellow transition">
+                                ${craft.title[currentLang]}
+                            </h3>
+                            <p class="text-xs sm:text-sm text-llanchama-200/90 leading-relaxed mb-4">
+                                ${craft.description[currentLang]}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 space-y-3">
+                        <div class="rounded-2xl bg-woodDark-950/85 border border-kene-amber/20 p-3.5 text-xs space-y-2">
+                            <p class="text-llanchama-200 flex items-start gap-2">
+                                <i class="fa-solid fa-coins text-kene-yellow mt-0.5 shrink-0"></i>
+                                <span><strong class="text-white">${t.priceLabel}</strong> <span class="text-kene-yellow font-bold">${craft.price}</span></span>
+                            </p>
+                            <p class="text-llanchama-200 flex items-start gap-2">
+                                <i class="fa-solid fa-location-dot text-kene-rose mt-0.5 shrink-0"></i>
+                                <span><strong class="text-white">${t.exactLocationLabel}</strong> ${craft.where[currentLang]}</span>
+                            </p>
+                        </div>
+
+                        <button class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-kene-magenta to-paloSangre-600 hover:from-kene-rose hover:to-paloSangre-500 text-white font-bold text-xs transition flex items-center justify-center gap-2 shadow-xl">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>${t.btnViewDetail}</span>
+                        </button>
+                    </div>
+                `;
+                galleryGrid.appendChild(itemCard);
+            });
+        }
+
+        // ======================================================================
+        // MODAL INTERACTIVO PARA VER DETALLES
+        // ======================================================================
+        function openModal(craft) {
+            document.getElementById('modalImg').src = craft.imageUrl;
+            document.getElementById('modalTitle').textContent = craft.title[currentLang];
+            document.getElementById('modalBadge').textContent = craft.badge[currentLang];
+            document.getElementById('modalPrice').textContent = craft.price;
+            document.getElementById('modalDesc').textContent = craft.description[currentLang];
+            document.getElementById('modalMaterials').textContent = craft.materials[currentLang];
+            document.getElementById('modalWhere').textContent = craft.where[currentLang];
+
+            const modal = document.getElementById('craftModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('craftModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal();
+                closeAdminModal();
+            }
+        });
+        document.getElementById('craftModal').addEventListener('click', (e) => {
+            if (e.target.id === 'craftModal') closeModal();
+        });
+        document.getElementById('adminModal').addEventListener('click', (e) => {
+            if (e.target.id === 'adminModal') closeAdminModal();
+        });
+
+        // ======================================================================
+        // SISTEMA DE ADMINISTRADOR E INSCRIPCIÓN DE EMPRENDIMIENTOS
+        // ======================================================================
+        const ADMIN_USER = 'admin';
+        const ADMIN_PASS = 'iquitos2026';
+        let uploadedImageDataUrl = '';
+
+        function isAdminLoggedIn() {
+            return sessionStorage.getItem('iquitos_admin_logged') === 'true';
+        }
+
+        function openAdminModal() {
+            const modal = document.getElementById('adminModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            updateAdminModalView();
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById('adminModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        function updateAdminModalView() {
+            const loginView = document.getElementById('adminLoginView');
+            const dashView = document.getElementById('adminDashboardView');
+            const headerBtn = document.getElementById('adminHeaderLabel');
+
+            if (isAdminLoggedIn()) {
+                loginView.classList.add('hidden');
+                dashView.classList.remove('hidden');
+                if (headerBtn) headerBtn.textContent = 'Admin ✓';
+                ensureInitialProductRow();
+                renderCustomEmprendimientosList();
+            } else {
+                loginView.classList.remove('hidden');
+                dashView.classList.add('hidden');
+                if (headerBtn) headerBtn.textContent = 'Admin';
+            }
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById('adminUser').value.trim();
+            const pass = document.getElementById('adminPass').value;
+            const errEl = document.getElementById('adminLoginError');
+
+            if (user === ADMIN_USER && pass === ADMIN_PASS) {
+                sessionStorage.setItem('iquitos_admin_logged', 'true');
+                errEl.classList.add('hidden');
+                document.getElementById('adminPass').value = '';
+                updateAdminModalView();
+            } else {
+                errEl.classList.remove('hidden');
+            }
+        }
+
+        function handleAdminLogout() {
+            sessionStorage.removeItem('iquitos_admin_logged');
+            updateAdminModalView();
+        }
+
+        function ensureInitialProductRow() {
+            const container = document.getElementById('empProductsContainer');
+            if (container.children.length === 0) {
+                addProductRow();
+            }
+        }
+
+        function addProductRow() {
+            const container = document.getElementById('empProductsContainer');
+            const row = document.createElement('div');
+            row.className = 'emp-prod-row grid grid-cols-1 sm:grid-cols-12 gap-2 items-center';
+            row.innerHTML = `
+                <input type="text" required placeholder="Nombre del producto (ej. Collar de huayruro)" class="emp-prod-name sm:col-span-6 px-3 py-2 rounded-xl bg-woodDark-950 border border-kene-amber/30 text-white text-xs focus:outline-none focus:border-kene-yellow">
+                <input type="text" required placeholder="Precio (ej. S/ 15 - S/ 30 ($4 - $8))" class="emp-prod-price sm:col-span-5 px-3 py-2 rounded-xl bg-woodDark-950 border border-kene-amber/30 text-white text-xs focus:outline-none focus:border-kene-yellow">
+                <button type="button" onclick="this.parentElement.remove()" class="sm:col-span-1 py-2 rounded-xl bg-woodDark-800 hover:bg-paloSangre-600 text-llanchama-200 hover:text-white text-xs transition" title="Quitar">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+            `;
+            container.appendChild(row);
+        }
+
+        function previewEmprendimientoImage(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                uploadedImageDataUrl = evt.target.result;
+                document.getElementById('empImagePreview').src = uploadedImageDataUrl;
+                document.getElementById('empImagePreviewWrap').classList.remove('hidden');
+                document.getElementById('empImagePreviewWrap').classList.add('flex');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleRegisterEmprendimiento(e) {
+            e.preventDefault();
+            const nameText = document.getElementById('empName').value.trim();
+            const badgeText = document.getElementById('empBadge').value.trim();
+            const category = document.getElementById('empCategory').value;
+            const budget = document.getElementById('empBudget').value;
+            const startPrice = parseInt(document.getElementById('empStartPrice').value, 10) || 15;
+            const descText = document.getElementById('empDesc').value.trim();
+            const placeText = document.getElementById('empPlace').value.trim();
+            const hours = document.getElementById('empHours').value.trim();
+            const urlInput = document.getElementById('empImageUrl').value.trim();
+            const finalImage = uploadedImageDataUrl || urlInput || 'images/tejidos-alma-amazonica.png';
+
+            const productRows = document.querySelectorAll('.emp-prod-row');
+            const products = [];
+            productRows.forEach(row => {
+                const pName = row.querySelector('.emp-prod-name').value.trim();
+                const pPrice = row.querySelector('.emp-prod-price').value.trim();
+                if (pName && pPrice) {
+                    products.push({
+                        name: { es: pName, en: pName, pt: pName },
+                        categoryLabel: { es: 'Artesanía', en: 'Craft', pt: 'Artesanato' },
+                        craftType: 'semillas',
+                        iconType: 'seeds',
+                        price: pPrice
+                    });
+                }
+            });
+
+            if (products.length === 0) {
+                alert('Agrega al menos un producto con su precio.');
+                return;
+            }
+
+            const customPlaces = JSON.parse(localStorage.getItem('iquitos_admin_places') || '[]');
+            const nextNumber = artisanPlaces.length + customPlaces.length + 1;
+
+            const newPlace = {
+                number: nextNumber,
+                id: 'custom-' + Date.now(),
+                isCustom: true,
+                shortName: nameText,
+                sidebarTitle: { es: nameText, en: nameText, pt: nameText },
+                name: { es: `${nextNumber}. ${nameText}`, en: `${nextNumber}. ${nameText}`, pt: `${nextNumber}. ${nameText}` },
+                badge: { es: badgeText, en: badgeText, pt: badgeText },
+                subtitleInfo: { es: badgeText, en: badgeText, pt: badgeText },
+                tagColor: 'bg-selva-500 text-white',
+                category,
+                craftTags: ['semillas', 'tagua', 'tejidos', 'cesteria', 'pintura-escamas'],
+                budget,
+                startPrice,
+                imageUrl: finalImage,
+                description: { es: descText, en: descText, pt: descText },
+                place: { es: placeText, en: placeText, pt: placeText },
+                hours,
+                products
+            };
+
+            customPlaces.push(newPlace);
+            localStorage.setItem('iquitos_admin_places', JSON.stringify(customPlaces));
+
+            // Resetear formulario y actualizar vista
+            document.getElementById('emprendimientoForm').reset();
+            uploadedImageDataUrl = '';
+            document.getElementById('empImagePreviewWrap').classList.add('hidden');
+            document.getElementById('empImagePreviewWrap').classList.remove('flex');
+            document.getElementById('empProductsContainer').innerHTML = '';
+            ensureInitialProductRow();
+
+            renderPlaces();
+            renderCustomEmprendimientosList();
+            closeAdminModal();
+
+            // Desplazar suavemente hacia la sección de lugares para ver el nuevo emprendimiento
+            document.getElementById('lugares-precios').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function deleteCustomEmprendimiento(id) {
+            let customPlaces = JSON.parse(localStorage.getItem('iquitos_admin_places') || '[]');
+            customPlaces = customPlaces.filter(p => p.id !== id);
+            localStorage.setItem('iquitos_admin_places', JSON.stringify(customPlaces));
+            renderPlaces();
+            renderCustomEmprendimientosList();
+        }
+
+        function renderCustomEmprendimientosList() {
+            const listEl = document.getElementById('customEmpList');
+            const countEl = document.getElementById('customEmpCount');
+            const customPlaces = JSON.parse(localStorage.getItem('iquitos_admin_places') || '[]');
+            countEl.textContent = customPlaces.length;
+
+            if (customPlaces.length === 0) {
+                listEl.innerHTML = '<p class="text-xs text-llanchama-200/60 italic">Aún no has inscrito emprendimientos adicionales.</p>';
+                return;
+            }
+
+            listEl.innerHTML = customPlaces.map(p => `
+                <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-woodDark-900 border border-kene-amber/25">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <img src="${p.imageUrl}" alt="" class="w-10 h-10 rounded-lg object-cover shrink-0 border border-kene-amber/30">
+                        <div class="min-w-0">
+                            <p class="text-xs font-bold text-white truncate">${p.name[currentLang]}</p>
+                            <p class="text-[11px] text-kene-yellow truncate">${p.badge[currentLang]}</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="deleteCustomEmprendimiento('${p.id}')" class="px-2.5 py-1.5 rounded-lg bg-paloSangre-700 hover:bg-paloSangre-500 text-white text-[11px] font-bold shrink-0 transition">
+                        <i class="fa-solid fa-trash"></i> Eliminar
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        // ======================================================================
+        // FILTROS
+        // ======================================================================
+        function setCraftFilter(craft) {
+            currentCraftFilter = craft;
+            document.querySelectorAll('.filter-chip-btn').forEach(btn => {
+                btn.classList.remove('bg-gradient-to-r', 'from-kene-amber', 'to-kene-yellow', 'text-woodDark-950', 'font-black', 'shadow-md');
+                btn.classList.add('bg-woodDark-900', 'border', 'border-kene-amber/30', 'text-llanchama-200', 'font-bold');
+            });
+            const active = document.getElementById(`chip-${craft}`);
+            if (active) {
+                active.classList.remove('bg-woodDark-900', 'border', 'border-kene-amber/30', 'text-llanchama-200', 'font-bold');
+                active.classList.add('bg-gradient-to-r', 'from-kene-amber', 'to-kene-yellow', 'text-woodDark-950', 'font-black', 'shadow-md');
+            }
+            renderPlaces();
+        }
+
+        function setCategoryFilter(category) {
+            currentCategory = category;
+            document.querySelectorAll('.filter-cat-btn').forEach(btn => {
+                btn.classList.remove('bg-gradient-to-r', 'from-kene-amber', 'to-kene-yellow', 'text-woodDark-950', 'shadow-md');
+                btn.classList.add('bg-woodDark-800', 'text-llanchama-200');
+            });
+            const active = document.getElementById(`cat-${category}`);
+            if (active) {
+                active.classList.remove('bg-woodDark-800', 'text-llanchama-200');
+                active.classList.add('bg-gradient-to-r', 'from-kene-amber', 'to-kene-yellow', 'text-woodDark-950', 'shadow-md');
+            }
+            renderPlaces();
+        }
+
+        function setBudgetFilter(budget) {
+            currentBudget = budget;
+            document.querySelectorAll('.filter-bud-btn').forEach(btn => {
+                btn.classList.remove('bg-kene-magenta', 'text-white', 'shadow');
+                btn.classList.add('bg-woodDark-800', 'text-llanchama-200');
+            });
+            const active = document.getElementById(`bud-${budget}`);
+            if (active) {
+                active.classList.remove('bg-woodDark-800', 'text-llanchama-200');
+                active.classList.add('bg-kene-magenta', 'text-white', 'shadow');
+            }
+            renderPlaces();
+        }
+
+        // ======================================================================
+        // CAMBIO DE IDIOMA (ES / EN / PT) PARA TODA LA PÁGINA
+        // ======================================================================
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            const t = uiTranslations[lang];
+            if (t.pageTitle) {
+                document.title = t.pageTitle;
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('bg-gradient-to-r', 'from-kene-amber', 'to-kene-yellow', 'text-woodDark-950', 'shadow');
+                btn.classList.add('text-llanchama-200');
+            });
+            const activeBtn = document.getElementById(`btn-${lang}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-llanchama-200');
+                activeBtn.classList.add('bg-gradient-to-r', 'from-kene-amber', 'to-kene-yellow', 'text-woodDark-950', 'shadow');
+            }
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (t[key]) {
+                    el.textContent = t[key];
+                }
+            });
+
+            renderPlaces();
+            renderCraftsGallery();
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (isAdminLoggedIn()) {
+                const headerBtn = document.getElementById('adminHeaderLabel');
+                if (headerBtn) headerBtn.textContent = 'Admin ✓';
+            }
+            renderPlaces();
+            renderCraftsGallery();
+        });
+    </script>
+</body>
+
+</html>
